@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+    #p1 {
+        width: 300px; height: 150px; padding: 20px;
+        border: 10px solid black;
+        background-color: yellow;            
+    }
+    </style>
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(function(){
+            $("#p1").html("<br>width=" +  $("#p1").width() 
+             + "<br>innerWidth=" + $("#p1").innerWidth()
+             + "<br>outerWidth=" + $("#p1").outerWidth()) ;
+        });     
+    </script>
+    <title>clone, remove, empty</title>
+</head>
+<body>
+    <h1>수치조작메서드</h1>
+    <p id="p1">내용1</p>
+</body>
+</html>

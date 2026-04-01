@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(function(){
+
+            $("#wrap").children().css("color", "blue");                     // 모든 자식 요소 선택자 
+            $("#wrap").children("h3").css("background-color", "yellow");    // 자식 요소 중 <h3> 요소  
+            $("#wrap > div").css("border", "gray solid 3px");        // 자식요소중 DIV 태그
+            $("#wrap p").css("background-color", "lightblue");             // 하위요소 중 모든 p 
+        });
+    </script>
+</head>
+<body>
+    <div id="wrap">
+        <h3>인접관계선택자</h3>
+        <ul>
+            <li id="list_1">부모 요소 선택자</li>
+            <li id="list_2">상위 요소 선택자</li>
+        </ul>
+        <p>내용1</p>
+        <div>
+            <h3>하위요소선택자</h3>
+            <p>내용2</p>
+        </div>
+    </div>
+</body>
+</html>

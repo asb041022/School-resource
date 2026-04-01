@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>블록태그와 인라인태그 구분</title>
+
+    <style>
+        #block {
+            background-color: lightcoral;
+        }
+        #inline {
+            background-color: lightseagreen;
+        }
+        #inlineBlock {
+            background-color: lightblue;
+        }
+        .a1, .a2 {
+            border: 1px solid green;
+            background-color: lightyellow;
+            width: 200px; height: 100px;
+            margin: 20px;
+        }
+        .a2 {
+            display: inline; /*width 와 height이 먹히지 않고 나란히 붙어서 출력*/
+        }
+
+        .b1, .b2 {
+            border: 1px solid green;
+            background-color: lightgreen;
+            /*width: 200px; height: 100px; 의미가 없음*/
+            /*margin: 10px; 위아래가 먹히지 않아서 이렇게 쓰면 의미가 없음*/
+            margin-right: 50px; margin-left: 50px; /*좌우로 따로따로 먹여줘야함*/
+        }
+        .b2 {
+            display: block;
+            width: 200px; height: 100px;
+            margin: 20px;
+        }
+        .c1 {
+            display: inline-block;
+            border: 1px solid green;
+            background-color: lightskyblue;
+            width: 200px; height: 100px;
+            margin: 20px;
+        }
+        #d1 {
+            visibility: hidden; /*화면에서 보이진 않지만 자리는 있음*/
+        }
+        #d2 {
+            display: none; /*화면에서 자리까지 사라져버림*/
+            
+        }
+    </style>
+
+</head>
+<body>
+    <h2>display 배치 유형</h2>
+    <div id="block">
+        <h3>블록태그(div) - 블록박스</h3>
+        <div class="a1">div</div>
+        <div class="a1">div</div>
+        <div class="a2">div 인라인박스</div>
+        <div class="a2">div 인라인박스</div>
+    </div>
+    <div id="inline">
+        <h3>인라인태그(span) - 인라인박스</h3>
+        <span class="b1">span</span>
+        <span class="b1">span</span>
+        <span class="b2">span 블록박스</span>
+        <span class="b2">span 블록박스</span>
+    </div>
+    <div id="inlineBlock">
+        <h3>인라인 + 블록박스</h3>
+        <div class="c1">div1</div>
+        <div class="c1" id="d1">div2</div>
+        <div class="c1">div3</div>
+        <div class="c1" id="d2">div4</div>
+    </div>
+</body>
+</html>

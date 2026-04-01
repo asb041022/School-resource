@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var info = navigator.userAgent.toLowerCase(); //소문자 변환
+        var agent = '';
+        if (info.includes('windows')) {
+            agent = '<h3>윈도우</h3>';
+        } else if(info.includes('macintosh')) {
+            agent = '<h3>맥</h3>';
+        } else if(info.includes('iphone')){
+            agent = '<h3>아이폰</h3>';
+        } else if(info.includes('android')) {
+            agent = '<h3>안드로이드</h3>';
+        }
+        document.write(info);
+        document.write(agent);
+        document.write('모니터 해상도 너비 : ' + screen.width + 'px <br>');
+        document.write('모니터 해상도 높이 : ' + screen.height + 'px <br>');
+        </script>
+</body>
+</html>

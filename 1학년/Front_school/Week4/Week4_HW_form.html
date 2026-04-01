@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4주차 과제_폼</title>
+</head>
+<body>
+    <h2>회원 가입 화면</h2>
+    <hr>
+    <form action="">
+        이름 : <input type="text" size="10" value=""> <br>
+        나이 : <input type="password" size="10" maxlength="10" value=""> <br>
+        직업 : <input type="text" list="job" placeholder="선택하세요"> <br>
+        자기소개 : <br>
+        <textarea placeholder="자기소개서 작성하기" cols="20" rows="5"></textarea> <br>
+        <input type="submit" value="Send">
+        <input type="reset" value="초기화">
+
+        <datalist id="job">
+            <option value="교사"></option>
+            <option value="공무원"></option>
+            <option value="학생"></option>
+        </datalist>
+    </form>
+</body>
+</html>

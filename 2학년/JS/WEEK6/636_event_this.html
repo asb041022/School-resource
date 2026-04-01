@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <button onclick="foo()">Button1</button>
+  <button class="btn2">Button2</button>
+  <button class="btn3">Button3</button>
+  <script>
+    const btn2 = document.querySelector(".btn2");
+    const btn3 = document.querySelector(".btn3");
+
+    btn2.onclick = foo; //foo는 어떤게 눌린건지 알 수 없음 => this 사용
+    btn3.addEventListener('click',foo);
+
+    function foo () {
+      console.log(this); // window
+    }
+    //전역 => window 객체의 property
+  </script>
+</body>
+</html>

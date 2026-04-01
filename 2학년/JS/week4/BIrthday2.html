@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        var input = prompt("생년월일 입력 yyyy-mm-dd hh:mm:ss 형식으로 입력");
+        var birthObj = new Date(input);
+        var now = new Date();
+
+        var timeDiff = now.getTime() - birthObj.getTime();
+        timeDiff = new Date(timeDiff);
+        var year = timeDiff.getFullYear() - 1970;
+        var month = timeDiff.getMonth();
+        var date = timeDiff.getDate();
+        document.write("태어난지" + year + "년" + month + "월" + date + "일 지났습니다");
+    </script>
+
+</body>
+</html>

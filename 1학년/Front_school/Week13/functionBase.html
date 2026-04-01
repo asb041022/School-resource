@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>함수기초_더하기</title>
+
+    <script>
+        function adder(a,b){
+            return a+b;
+        }
+    </script>
+    <style>
+        button,p{
+            display: inline-block;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="fun_1()">더하기 함수</button>
+    <p id="prm1"></p>
+    <br>
+    <button onclick="fun_2()">수식계산 eval함수</button>
+    <p id="prm2"></p>
+    <br>
+    <button onclick="fun_3()">isNall</button>
+    <p id="prm3"></p>
+
+    <script>
+
+        function fun_1(){
+            let n = parseInt(prompt("첫번째 정수 입력", 10))
+            let m = parseInt(prompt("두번째 정수 입력", 10))
+            let res = adder(n,m);
+            document.getElementById("prm1").innerHTML = n + "+" + m + "=" + res;
+        }
+        
+        function fun_2(){
+            let n = prompt("수식 입력")
+            let res = eval(n);
+            document.getElementById("prm2").innerHTML = n + "=" + res;
+        }
+
+        function fun_3(){
+            let n = prompt("데이터 입력")
+            let res;
+            if(isNaN(n)){
+                res = "숫자가 아닙니다"
+            }
+            else {
+                res = "숫자 입니다"
+            }
+            document.getElementById("prm3").innerHTML = n + "는 " + res;
+        }
+
+    </script>
+</body>
+</html>

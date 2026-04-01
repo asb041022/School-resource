@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>객체 배열</title>
+</head>
+<body>
+    <script>
+        let plots = [-20, -10, 0, 5, 15];
+        document.write("plots = " + plots + "<br>");
+        plots[5] = 22;
+        plots[6] = 50;
+        plots[10] = 100;
+
+        for(let i=0; i<plots.length; i++){
+            document.writeln(plots[i]);
+        }
+
+        document.write("<br>");
+
+        let week = new Array("월", "화", "수", "목", "금");
+        week[4] = "Fri";
+        week[5] = "Sat";
+        week[6] = "Sun";
+
+        document.write(week + "<br>" + "week 배열의 개수 = " + week.length + "<br>");
+
+        let today = new Date();
+        document.write(today + "<br>");
+
+        let weekday = today.getDay(); //요일을 가져오는 메서드 함수, 일=0, 월=1
+        document.write("요일 번호 : " + weekday + "<br>");
+        document.write("요일 : " + week[weekday-1]);
+    </script>
+</body>
+</html>

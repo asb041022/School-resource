@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>도시 목록 으헤헤헤ㅔ헤헿</title>
+    <script src="jQuery-3.7.1.js"></script>
+    <!-- <script src="city.js"></script> -->
+    <style>
+        .red  { color: red; }
+        .blue { color: blue; }
+        .green  { color: green; }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Cities</h1>
+        <ul>
+          <li id="one" class="red">Seoul</li>
+          <li id="two" class="red">London</li>
+          <li id="three" class="red">Newyork</li>
+          <li id="four">Tokyo</li>
+        </ul>
+      </div>
+      <button onclick="changeText()">ChangeText</button>
+
+      <script>
+        function changeText() {
+            // $(".red").class("blue").html("Busan");
+            $(".red").css("color", "blue").html("Busan");
+
+            /*
+            let nodes = document.querySelectorAll('.red');
+            console.log(nodes);
+            for (let x = 0 ; x < nodes.length; x++)
+                nodes[x].className = "blue";
+                nodes[x].innerHTML = "Busan";
+        */
+        }
+      </script>
+</body>
+</html>

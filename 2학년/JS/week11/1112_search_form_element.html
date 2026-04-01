@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(function(){
+            $(":text").css("border", "1px solid red");
+            $(":button").css("background-color","yellow").css("border","1px solid black");
+            $(":selected").css("background-color", "red");
+            $("input:checked").parent().css("background-color", "pink")
+        });     
+    </script>
+    <title>Document</title>
+</head>
+<body>
+    <h3>회원가입양식</h3>
+    <form>
+        <ul>
+            <li>이름: <input type="text"> 
+                <input type="button" value="중복체크">
+            </li>
+            <li>이메일: <input type="text">@
+                <select>
+                <option value="naver" selected>naver.com</option>
+                <option value="gmail">gmail.com</option>
+                <option value="daum">daum.net</option>
+                </select>
+            </li>
+            <li>성별: 
+                <label>
+                    <input type="radio" name="gender" checked>남성
+                </label>
+                <label>
+                    <input type="radio" name="gender">여성
+                </label>
+            </li>
+        </ul>
+    </form>
+</body>
+</html>

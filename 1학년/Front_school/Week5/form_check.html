@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5주차 기초</title>
+</head>
+<body>
+    <form action="">
+        <!-- <h3>회원가입 폼</h3> -->
+        <fieldset>
+            <legend>회원가입 폼</legend>
+            <label>이름 : <input type="text" autofocus></label><br>
+            <label>암호 : <input type="password" required></label><br>
+            <label>메일 : <input type="email" placeholder="id@host" required></label><br>
+            <label>번호 : <input type="tel" placeholder="010-1234-5678" readonly></label><br>
+        </fieldset>
+        <label for="txt">
+            자기소개 : <br>
+            <textarea id="txt" cols="50" rows="5" placeholder="자기소개하기"></textarea>
+        </label><br>
+        <input type="submit" value="전송1">
+        <button type="submit">전송2</button>
+    </form>
+
+    <form action="">
+        <h3>체크박스와 라디오 버튼</h3>
+        <div> <!--구역을 나누는 역할 -->
+            <label><input type="checkbox" value="1" checked>짜장면</label>
+            <label><input type="checkbox" value="2">짬뽕</label>
+            <label><input type="checkbox" value="3">탕수육</label>
+        </div>
+        <div>
+            <input type="radio" id="v1" name="china" checked>
+                <label for="v1">짜장면</label>
+            <input type="radio" name="china">짬뽕
+            <input type="radio" name="china">탕수육
+        </div>
+
+        <hr>
+        
+        <h3>콤보박스</h3>
+        <div>
+            <select>
+                <option value="11">짜장면</option>
+                <option value="12" selected>짬뽕</option>
+                <option value="13">탕수육</option>
+            </select>
+        </div>
+        <div>
+            <input type="text" list="china">
+            <datalist id="china">
+                <option value="짜장면"></option>
+                <option value="짬뽕"></option>
+                <option value="탕수육"></option>
+            </datalist>
+        </div>
+        
+        <hr>
+        
+        <div>
+            <h3>색 선택 : 컬러 다이얼로그</h3>
+            <input type="color" value="#CC6666" onchange="document.body.style.background=this.value">
+        </div>
+
+        <hr>
+
+        <div>
+            <h3>날짜와 시간 입력</h3>
+            날짜 : <input type="date" value="2023-09-26"><br>
+            시간 : <input type="time" value="11:14"><br>
+            날짜&시간 : <input type="datetime-local" value="2023-09-26T11:15">
+        </div>
+
+        <hr>
+
+        <h3>숫자 입력 : 스핀버튼과 슬라이드 바</h3>
+        <div>
+            스핀버튼 : <input type="number" value="0" min="-5.0" max="5.0" step="0.5"><br>
+            슬라이드 바 : 최소<input type="range" list="temp">최대
+            <datalist id="temp">
+                <option value="0"></option>
+                <option value="50"></option>
+                <option value="100"></option>
+            </datalist>
+        </div>
+    </form>
+</body>
+</html>

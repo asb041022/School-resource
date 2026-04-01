@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>컴소과 학생목록</title>
+    <style>
+ 
+        table{
+            border: 2px solid; border-collapse: collapse; text-align: center;
+        }
+
+        th, td{ border: 1px solid; padding: 10px 5px;}
+
+        th{background-color: teal; color: white;}
+        td:nth-child(1){width: 40%}
+        th{border-bottom: double red;}
+
+        /* 직접 만들지 않았지만 그래서 보이지는 않지만 실제 */
+        /* 테이블 안에 첫번째 자식은 tr이 아니라 tbody라는 녀석임 */
+        table>:nth-child(1){background-color: rgb(141, 141, 243);}
+
+        table>tr{color: yellowgreen;} /* 적용이 안됨. 테이블 바로 밑에는 tbody라서 */
+
+    </style>
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <td>이름</td>
+                <td>메일주소</td>
+                <td>성별</td>
+                <td>전화번호</td>
+                <td>생년월일</td>
+            </tr>
+        </thead>
+        <tbody>
+        <% for (let user of rows){ %>
+        <tr>
+            <td><%=user.name %></td>
+            <td><%=user.email %></td>
+            <td><%=user.gender %></td>
+            <td><%=user.tel %></td>
+            <td><%=user.birth %></td>
+        </tr>
+        <% } %>
+        </tbody>
+    </table>
+</body>
+</html>

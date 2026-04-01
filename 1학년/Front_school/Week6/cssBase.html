@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- 방법 1 -->
+    <link rel="stylesheet" type="text/css" href="cssBase0.css">
+    
+    <!-- 방법 2 -->
+    <style>@import url(cssBase1.css);</style>
+
+    <!-- 방법 3 -->
+    <style>
+        body{
+           background-color: mistyrose; 
+        }
+        h3{
+            color: purple;
+        }
+        hr{
+            border: 5px solid yellowgreen; /*직선 테두리*/
+        }
+        span{
+            color: darkblue; font-size: 20px;
+        }
+    </style>
+
+    <title>CSS</title>
+</head>
+<body>
+    <div>
+        <h3>CSS 스타일 맛보기</h3>
+        <hr>
+        <p>나는 <span>웹 프로그래밍</span>을 좋아합니다.</p>
+    </div>
+    
+    <div>
+        <h3>소연재</h3>
+        <hr>
+        <p>
+            저는 체조 선수 소연재입니다. 음악을 들으면서 <span>책읽기</span>
+            를 좋아합니다. 김치 찌개와 막국수 무척 좋아합니다.
+        </p>
+    </div>
+
+    <div>
+        <!-- 방법 4 -->
+        <h3 style="color: darkorange;">손흥민</h3>
+        <hr>
+        <p><span>오페라</span>를 좋아하고 <span>엘비스 프레슬리</span>를 좋아하고 축구를 사랑합니다.</p>
+    </div>
+</body>
+</html>

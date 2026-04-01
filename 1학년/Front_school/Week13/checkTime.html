@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>시간에 따른 배경 변경 및 삭제</title>
+</head>
+<body>
+    <button onclick="timeCheck()">시간확인</button>
+    <button onclick="reset()">삭제</button>
+    <p id="timePrn"></p>
+
+    <script>
+        function timeCheck(){
+            let today = new Date();
+            let sec = today.getSeconds();
+            if (sec % 2 == 0){
+                document.body.style.backgroundColor = "violet";
+            }
+            else {
+                document.body.style.backgroundColor = "lightskyblue";
+            }
+            
+            document.getElementById("timePrn").innerHTML = "<h3>" + today.toLocaleDateString() + "</h3>";
+        }
+        
+        function reset(){
+            document.body.style.backgroundColor = "white";
+            document.getElementById("timePrn").innerHTML = "";
+        }
+    </script>
+</body>
+</html>

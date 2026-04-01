@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+		.a {
+			width: 50px; height: 50px;
+			background-color: orange;
+			position: relative;
+		}
+	</style>
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(function(){
+            $("button").eq(0).click(function(){
+                $(".a")
+                .animate({left: "+=60px"},3000)
+                .animate({width: "+=60px"},3000)
+                .animate({height: "+=60px"},3000)
+            });
+            $("button").eq(1).click(function(){
+                $(".a")
+                .delay(3000)
+                .animate({left: "+=60px"},3000)
+                .animate({width: "+=60px"},3000)
+                .animate({height: "+=60px"},3000)
+            });
+            $("button").eq(2).click(function(){
+                $(".a").stop();
+            });
+            $("button").eq(3).click(function(){
+                $(".a").stop(false,true);
+            });
+            $("button").eq(4).click(function(){
+                $(".a").stop(true,false);
+            });
+            $("button").eq(5).click(function(){
+                $(".a").stop(true,true);
+            });
+        });
+    </script>
+    <title>SlideUp, FadeIn Effect</title>
+</head>
+<body>
+    <button>animate</button>
+    <button>3초 지연</button>
+    <button>stop()</button>
+    <button>stop(false, true)</button>
+    <button>stop(true, false)</button>
+    <button>stop(true,true)</button>
+    <div class="a"></div>
+</body>
+</html>

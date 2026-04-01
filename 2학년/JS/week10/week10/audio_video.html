@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>오디오와 비디오 내장하기</h3>
+    <hr>
+    <p id="audioPlayer"><!-- <audio id="audio" src="./media/EmbraceableYou.mp3" controls></audio> --></p>
+    <hr>
+
+    <video id="video" width="300" height="200" >
+        <source src="media/bear.mp4" type="video/mp4">
+        웹 브라우저가 video 태그를 지원하지 않습니다.
+    </video>
+    <button onclick="pause()">재생</button>
+    <script>
+        function audioPlay(){
+            let audio = document.createElement("audio");
+            audio.setAttribute("src","media/EmbraceableYou.mp3");
+            let p = document.getElementById("audioPlayer");
+            p.appendChild(audio);
+            audio.play();
+            //alert(audio.duration);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>newObject</title>
+    <script>
+        function product(){
+            return this.x * this.y; //this = 현재 사용할 객체 이름을 대신
+        }
+        function division(){
+            return this.x / this.y; //this = 현재 사용할 객체 이름을 대신
+        }
+    </script>
+</head>
+<body>
+    <script>
+        let calc = new Object(); //빈객체
+        calc.x = 2; //프로퍼티 x 생성
+        calc.y = 3;
+
+        calc.product = product; //메서드(함수)
+        calc.division = division;
+
+        document.write(calc.product() + "<br>");
+        document.write(calc.division());
+    </script>    
+</body>
+</html>

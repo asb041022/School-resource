@@ -1,0 +1,17 @@
+
+<!DOCTYPE html>
+<body>
+    <button class="btn">click!</button>
+    <script>
+        const btn = document.querySelector('.btn');
+        //console.log(btn); //btn element 출력
+        btn.onclick = evtHandler; //함수 객체 자체를 할당
+        //btn.onclick = evtHandler(); //함수 실행 결과를 할당
+               
+        function evtHandler() {
+            alert('Button clicked!');
+        };
+    </script>
+</body>
+</html>
+

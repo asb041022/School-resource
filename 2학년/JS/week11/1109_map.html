@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(function(){
+            
+            let arr = [{"area":"Seoul"}, {"area":"London"}, {"area":"Newyork"}, {"area":"Paris"}];
+            //map 
+            let result = $.map(arr, function(obj, i){ //map은 전역함수인거임 = new 불가
+                if(obj.area != "Seoul")  return obj;
+            });
+
+            //result 도 Array 임
+            $.each(result, function(i, obj){
+                document.body.innerHTML += "<h3>" + obj.area + "</h3>";
+            })
+        });
+    </script>
+    <title>Document</title>
+</head>
+<body>
+
+</body>
+</html>

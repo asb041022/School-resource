@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <audio id="audio" src="media/EmbraceableYou.mp3"></audio>
+    <div id="msg">메시지 출력</div>
+    <button id="play" onclick="control(event)">play</button>
+    <button id="pause" onclick="control(event)">pause</button>
+    <button id="replay" onclick="control(event)">replay</button>
+    <button id="vol-" onclick="control(event)">vol-</button>
+    <button id="vol+" onclick="control(event)">vol+</button>
+    <button id="mute" onclick="control(event)">mute</button>
+    <script>
+        let audio = document.getElementById("audio");
+        let div = document.getElementById("msg");
+
+        function control(e){
+            let id = e.target.id ;
+            if (id == "play"){
+                audio.play();
+                div.innerHTML = "재생중"
+            }
+            else if(id == "pause"){
+                audio.pause();
+                div.innerHTML = "일시정지중"
+            }
+            else if(id == "replay"){
+                audio.load();
+                audio.play();
+                div.innerHTML = "처음부터 다시 재생중"
+            }
+            else if(id == "vol-"){
+                audio.volume -= 0.1;
+                if (audio.volume < 0.1) 
+                    audio.volume =0;
+                div.innerHTML = "볼륨감소"
+            }
+            else if(id == "vol+"){
+                audio.pause();
+                div.innerHTML = "볼륨증가"
+            }
+            else if(id == "mute"){
+                audio.pause();
+                div.innerHTML = "일시정지중"
+            }
+
+        }
+    </script>
+</body>
+</html>

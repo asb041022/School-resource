@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        for(let i=1; i<=5; i++){
+            if(i==4) break;
+            document.writeln(i); //1 2 3까지 출력 후 4를 만나 브레이크
+        }
+
+        for(let i=1; i<=5; i++){
+            if(i==4) continue;
+            //1 2 3까지 출력 후 4를 만나면 continue 만남
+            //=> continue는 본인 이하의 코드를 실행시키지 않고 중단한 후 다음 반복을 진행
+            // 1 2 3 5 로 결과값이 나옴
+            document.writeln(i);
+        }
+    </script>
+</body>
+</html>

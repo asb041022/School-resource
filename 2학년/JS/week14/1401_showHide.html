@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(function(){
+            $(".btn1").click(function(){
+                $("img").hide();
+            });
+            $(".btn2").click(function(){
+                $("img").hide("slow");
+            });
+            $(".btn3").click(function(){
+                $("img").show();
+            });
+            $(".btn4").click(function(){
+                $("img").show(2000);
+            });
+            $(".btn5").click(function(){
+                $("img").show("fast");
+            })
+        });
+    </script>
+    <title>Show, Hide Effect</title>
+</head>
+<body>
+    <div>
+        <p>
+            <button class="btn1">hide</button>
+            <button class="btn2">hide("slow")</button>
+            <button class="btn3">show()</button>
+            <button class="btn4">show(2000)</button>
+            <button class="btn5">show("fast")</button>
+        </p>
+        <img src="images/incheon.jpg" alt="">
+    </div>
+</body>
+</html>

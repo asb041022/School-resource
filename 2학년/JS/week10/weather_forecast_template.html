@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>이미지바꾸기</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <style>
+        body {
+        background: #fff;
+        color: #444;
+        font-family: "Segoe UI", sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        }
+        h1, h2, h3, h4, h5, h6 {
+        margin: 0 0 15px 0;
+        padding: 0;
+        font-family: "Segoe UI", sans-serif;
+        font-weight:700;
+        }
+        button{
+            border-width: 0px;
+        }
+        /*--------------------------------------------------------------
+        # Weather Card
+        --------------------------------------------------------------*/
+        .weather__card {
+        width: 800px;
+        padding: 40px 30px;
+        background-color: #f3e6c5;
+        border-radius: 20px;
+        color:#3C4048;
+        }
+        .weather__card h2 {
+        font-size:120px;
+        font-weight:700;
+        color:#3C4048;
+        line-height: .8;
+        }
+        .weather__card h3 {
+        font-size: 40px;
+        font-weight: 600;
+        line-height: .8;
+        color:#3C4048;
+        }
+        .weather__card h5 {
+        font-size: 20px;
+        font-weight: 400;
+        line-height: .1;
+        color:#9D9D9D;
+        }
+        .weather__card img {
+        width: 120px;
+        height: 120px;
+        }
+        .weather__card .weather__description {
+        background-color: #fff;
+        border-radius: 25px;
+        padding: 5px 13px;
+        border:0;
+        outline: none;
+        color:#7F8487;
+        font-size: .956rem;
+        font-weight: 400;
+        }
+        /*--------------------------------------------------------------
+        # Weather Status
+        --------------------------------------------------------------*/
+        .weather__status img {
+        height: 20px;
+        width: 20px;
+        vertical-align:middle;
+        }
+        .weather__status span {
+        font-weight: 500;
+        color: #3C4048;
+        font-size: .9rem;
+        padding-left: .5rem;
+        }
+        /*--------------------------------------------------------------
+        # Weather Forecast
+        --------------------------------------------------------------*/
+        .weather__forecast img {
+        height: 25px;
+        width: 25px;
+        vertical-align:middle;
+        }
+        .weather__forecast span {
+        font-weight: 500;
+        color: #3C4048;
+        font-size: 1rem;
+        padding: 5px 10px;
+        }
+    </style>
+
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <!-- Weather -->
+    <div class="container mt-5">
+        <div class="d-flex flex-row justify-content-center align-items-center">
+            <div class="weather__card">
+                <div class="d-flex flex-row justify-content-center align-items-center">
+                    <div class="p-3">
+                        <h2 id="temp">15&deg;</h2>
+                    </div>
+                    <div class="p-3">
+                        <img id="weather_img" src="https://svgur.com/i/oKG.svg">
+                    </div>
+                    <div class="p-3">
+                        <h5 id="date">Tuesday, 10 AM</h5>
+                        <h3 id="city">San Francisco</h3>
+                        <span class="weather__description">Mostly Cloudy</span>
+                    </div>
+                </div>
+                <div class="weather__status d-flex flex-row justify-content-center align-items-center mt-3">
+                    <div class="p-4 d-flex justify-content-center align-items-center">
+                        <img src="https://svgur.com/i/oHw.svg">
+                        <span id="humidity">10%</span>
+                    </div>
+                    <div class="p-4 d-flex justify-content-center align-items-center">
+                        <img src="https://svgur.com/i/oH_.svg">
+                        <span id="pressure">980 hPa</span>
+                    </div>
+                    <div class="p-4 d-flex justify-content-center align-items-center">
+                        <img src="https://svgur.com/i/oKS.svg">
+                        <span id="wind_speed">10 m/sec</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Weather Forecast -->
+    <div id="day_list" class="weather__forecast d-flex flex-row justify-content-center align-items-center mt-3">
+        <div class="p-4 d-flex flex-column justify-content-center align-items-center">
+            <span>Wed</span>
+            <img src="https://svgur.com/i/oJe.svg">
+            <span>13&deg;</span>
+        </div>
+
+        <div class="p-4 d-flex flex-column justify-content-center align-items-center">
+            <span>Thu</span>
+            <img src="https://svgur.com/i/oKG.svg">
+            <span>15&deg;</span>
+        </div>
+
+        <div class="p-4 d-flex flex-column justify-content-center align-items-center">
+            <span>Wed</span>
+            <img src="https://svgur.com/i/oKG.svg">
+            <span>15&deg;</span>
+        </div>
+
+        <div class="p-4 d-flex flex-column justify-content-center align-items-center">
+            <span>Fri</span>
+            <img src="https://svgur.com/i/oJe.svg">
+            <span>13&deg;</span>
+        </div>
+
+        <div class="p-4 d-flex flex-column justify-content-center align-items-center">
+            <span>Sat</span>
+            <img src="https://svgur.com/i/oJx.svg">
+            <span>13&deg;</span>
+        </div>
+
+        <div class="p-4 d-flex flex-column justify-content-center align-items-center">
+            <span>Sun</span>
+            <img src="https://svgur.com/i/oJU.svg">
+            <span>11&deg;</span>
+        </div>
+
+        <div class="p-4 d-flex flex-column justify-content-center align-items-center">
+            <span>Mon</span>
+            <img src="https://svgur.com/i/oJU.svg">
+            <span>11&deg;</span>
+        </div>
+
+        <div class="p-4 d-flex flex-column justify-content-center align-items-center">
+            <span>Tue</span>
+            <img src="https://svgur.com/i/oJy.svg">
+            <span>6&deg;</span>
+        </div>
+    </div>
+    <div class="p-4 d-flex flex-column justify-content-center align-items-center">
+        <button onclick="getCurrentLocation();">이 지역 날씨 확인하기</button>
+    </div>
+
+    <script>
+        let lat, log;
+        let weather;
+        let city;
+        const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
+
+        //PC 좌표 가져오기
+        function locationCallback(position){
+            lat = position.coords.latitude;
+            log = position.coords.longitude;
+
+            //console.log(lat, log);
+
+            getWeatherInfo();
+            getCityInfo();
+        }
+
+        //현재 위치 찾기
+        function getCurrentLocation(){
+            navigator.geolocation.getCurrentPosition(locationCallback); //내장함수
+        }
+
+
+        //날씨 정보
+        function getWeatherInfo(){
+            const xhr = new XMLHttpRequest();
+
+            xhr.open(`GET`, `https://api.openweathermap.org/data/3.0/onecall?lat=${lat}&lon=${log}&lang=kr&units=metric&exclude=minutely,hourly,alerts&appid=a3812bf47ae65819c7dfdd18c07bb085`);
+            xhr.send();
+            xhr.onreadystatechange = function() {
+                if (xhr.readyState !== 4) return;
+                if (xhr.status === 200) {
+                    weather = JSON.parse(xhr.responseText);
+
+                    //console.log(Date(weather.current.dt * 1000)); //ms가 필요해서 *1000 하는거임
+
+                    //온도 습도 기압 풍속
+                    document.getElementById("temp").innerHTML = Math.floor(weather.current.temp) + "&deg;";
+                    document.getElementById("humidity").innerHTML = weather.current.humidity + " %";
+                    document.getElementById("pressure").innerHTML = weather.current.pressure + " hPa"
+                    document.getElementById("wind_speed").innerHTML = weather.current.wind_speed + " m/sec";
+
+                    //날씨 설명
+                    document.querySelector(".weather__description").innerHTML = weather.current.weather[0].description;
+
+                    //오늘 날씨 이미지 변경
+                    document.getElementById("weather_img").src = `https://openweathermap.org/img/wn/${weather.current.weather[0].icon}@2x.png`;
+
+                    //주간 날씨 변경
+                    let htmlStr = "";
+                    for (let x of weather.daily){
+                        let weekday = new Date(x.dt * 1000);
+                        htmlStr += `<div class="p-4 d-flex flex-column justify-content-center align-items-center"><span>${weekday.getDay()}</span><img src= "https://openweathermap.org/img/wn/${x.weather[0].icon}.png"><span>${Math.floor(x.temp.day)}&deg;</span></div>`;
+                        console.log(weekday.getDay());
+
+                    }
+                    document.getElementById("day_list").innerHTML = htmlStr;
+
+                } else {
+                    console.log(`[${xhr.status}] : ${xhr.statusText}`);
+                }
+            }
+        }
+
+        //도시명 변경
+        function getCityInfo(){
+            const xhr = new XMLHttpRequest();
+
+            xhr.open(`GET`, `https://api.openweathermap.org/geo/1.0/reverse?lat=${lat}&lon=${log}&appid=a3812bf47ae65819c7dfdd18c07bb085`);
+            xhr.send();
+            xhr.onreadystatechange = function() {
+                if (xhr.readyState !== 4) return;
+                if (xhr.status === 200) {
+                    city = JSON.parse(xhr.responseText);
+                    console.log(city);
+                    
+                    document.getElementById("city").innerHTML = city[0].local_names.ko;
+                } else {
+                    console.log(`[${xhr.status}] : ${xhr.statusText}`);
+                }
+            }
+        }
+    </script>
+
+</body>
+</html>

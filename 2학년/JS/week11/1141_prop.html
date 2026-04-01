@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(function(){
+            $("#chk1").click(function(){
+                let a = $(this).prop("checked");
+                let b = $(this).prop("defaultValue");
+                $("#txt1").text(b + " 선택유무: " + a);
+            });
+            $("#chk2").click(function(){
+                let a = $(this).is(":checked");
+                let b = $(this).val();
+                $("#txt2").text(b + " 선택유무: " + a);
+            });
+            $("#edit1").on("click change",function(){
+                let a = $(this).val();
+                $("#txt3").text("입력문자열: " + a);
+            });
+        });     
+    </script>
+    <title>Document</title>
+</head>
+<body>
+    <div id="outer_wrap">
+        <h1>prop(), is() 메서드</h1>
+        <section id="inner_wrap">
+            <input type="checkbox" id="chk1" value="chk1">체크1<br>
+            <input type="checkbox" id="chk2" value="chk2">체크2<br>
+            <input type="text" id="edit1" value="기본값">
+        </section>
+        <p id="txt1"></p>
+        <p id="txt2"></p>
+        <p id="txt3"></p>
+    </div>
+</body>
+</html>

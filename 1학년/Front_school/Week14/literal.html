@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>리터럴</title>
+
+    <script>
+        let calc = {
+            x : 2,
+            y : 3,
+            product : function(){
+                return this.x * this.y;
+            },
+            division : function(){
+                return this.x/this.y;
+            }
+        }
+    </script>
+
+</head>
+<body>
+    <script>
+        document.write(calc.product() + "<br>");
+        document.write(calc.division());
+    </script>
+</body>
+</html>

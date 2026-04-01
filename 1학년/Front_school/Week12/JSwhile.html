@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS_while문</title>
+</head>
+<body>
+    <script>
+        let num = parseInt(prompt("정수입력"));
+
+        let i=0, sum=0;
+        while(i<=num){
+            sum += i;
+            i++
+        }
+        document.write("0에서" + num + "까지의 합 : " + sum);
+
+
+    </script>
+    <script>
+        let num2 = parseInt(prompt("정수입력"));
+
+        let i2=0, sum2=0;
+        while(true){ //true = 무한루프 => 멈출 타이밍을 따로 설정해줘야함
+            sum2 += i2;
+            if(sum>=1000){ //무한루프 정지 명령
+                break //브레이크
+            }
+            i2++
+        }
+        document.write("0에서" + num2 + "까지의 합 : " + sum2);
+
+        
+    </script>
+
+</body>
+</html>

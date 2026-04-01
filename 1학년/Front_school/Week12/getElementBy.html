@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>요소접근_계산기</title>
+
+    <style>
+        form {
+            border: 2px solid blue;
+            width: 500px; height: 300px; padding: 15px;
+        }
+        label {
+            display: block;
+            margin: 5px;
+        }
+        label>span {
+            display: inline-block;
+            width: 100px; text-align: right;
+        }
+        p {
+            margin: 5px;
+        }
+    </style>
+
+</head>
+<body>
+    <form>
+        <h1>덧셈 계산하기</h1>
+        <label><span>첫번째 정수 : </span><input id="firstInt" type="text"></label> <br>
+        <label><span>두번째 정수 : </span><input id="secondInt" type="text"></label> <br>
+        <label><span>세번째 정수 : </span><input id="thirdInt" type="text"></label> <br>
+        <label><span></span><input type="button" value="계산" onclick="cal()"></label> <!-- 앞에 span태그가 들어가면 위치가 맞춰짐  -->
+        <p id="result"></p>
+    </form>
+
+    <script>
+        function cal() {
+            /* let first = document.getElementById("firstInt");
+            => 그냥 이렇게 불러오면 입력받은 값이 아닌 input태그 전체를 불러오게됨*/
+            
+            let first = document.getElementById("firstInt").value; //값만 불러와야함 => value 사용
+            /* console.log(first); //디버깅 확인 */
+            let second = document.getElementById("firstInt").value;
+            let third = document.getElementById("firstInt").value;
+                //id 값을 가져오기위해 1. 변수명 설정 2. id값을 맞춰 불러오기
+            let sum = parseInt(first) + parseInt(second) + parseInt(third);
+                //JS에서는 문자열로 값을 받음 => 계산을 위해선 정수로 변환 필요 => parseInt로 변환
+
+            document.getElementById("result").innerHTML = "<h3>덧셈결과 : "+ sum +"</h3>";
+                //결과값을 result태그 안에 삽입 => HTML 안에 출력값을 넣어줌
+        }
+    </script>
+</body>
+</html>

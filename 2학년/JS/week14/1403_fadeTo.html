@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(function(){
+            let opacity = 1;
+            $(".opacity").text(Math.floor(opacity*100));
+            $(".btnminus").click(function(){
+                opacity -= 0.1;
+                if (opacity < 0) opacity = 0;
+                $(".opacity").text(Math.floor(opacity*100));
+                $("img").fadeTo("slow",opacity);
+            });
+            $(".btnplus").click(function(){
+                opacity += 0.1;
+                if (opacity > 1) opacity = 1;
+                $(".opacity").text(Math.floor(opacity*100));
+                $("img").fadeTo("slow",opacity);
+            });
+        });
+    </script>
+    <title>SlideUp, FadeIn Effect</title>
+</head>
+<body>
+    <div>
+        <p>
+            <button class="btnminus">-</button>
+            <span class="opacity"></span>%
+            <button class="btnplus">+</button>
+        </p>
+        <img src="images/incheon.jpg" alt="">
+    </div>
+</body>
+</html>

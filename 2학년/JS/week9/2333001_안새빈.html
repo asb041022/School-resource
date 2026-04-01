@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>이미지바꾸기</title>
+    <style>
+        p {display: flex;}
+        .large {margin: 0; padding: 0; width:600px; height:400px}
+        .small {margin: 0; padding: 0; width:150px; height:100px}
+    </style>
+
+</head>
+<body>
+    <h1>이미지 뷰어</h1>
+    <p><img src="images/pic_1.jpg" id ="cup_img_large" class="large"></p>
+    <p class="list">   
+    </p>
+    <script>
+        function loadImageFromServer(){
+            // XMLHttpRequest 객체의 생성
+            const xhr = new XMLHttpRequest();
+            
+            // 비동기 방식으로 Request를 오픈한다
+            xhr.open('GET', 'week9\imagelist.html');
+            // Request를 전송한다
+            xhr.send();
+
+            //Event Handler 상태 변화 체크
+            xhr.onreadystatechange = function(){
+                if(xhr.readyState !== XMLHttpRequest.DONE) return;
+                //상태코드가 200 OK면
+                if (xhr.status === 200) {
+                    p.innerHTML = xhr.responseText;
+                } else {
+                    console.log(`[${xhr.status}] : ${xhr.statusText}`)
+                }
+            };
+        }   
+    </script>
+</body>
+</html>

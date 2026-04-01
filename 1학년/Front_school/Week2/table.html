@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>표</title>
+    <style>
+        table {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h3>기본 구조를 가진 표</h3>
+    <hr>
+    <table border="1">
+        <caption>대학 친구</caption> <!--표 상단에 제목 출력-->
+        
+        <thead> <!--표 첫쨋줄 설명 부분-->
+            <tr>
+                <th>친구들 이름</th>
+                <th>애들 학번</th>
+                <th>대충 성별</th>
+            </tr>
+        </thead>
+
+        <tfoot>
+            <tr>
+                <th>우리</th>
+                <th>애들</th>
+                <th>바보</th>
+            </tr>
+        </tfoot>
+
+        <tbody> <!--표 본문 내용-->
+            <tr>
+                <td>박세인</td>
+                <td>0000000</td>
+                <td>여성</td>
+            </tr>
+            <tr>
+                <td>성윤정</td>
+                <td>0000000</td>
+                <td>여성</td>
+            </tr>
+            <tr>
+                <td>정여진</td>
+                <td>0000000</td>
+                <td>여성</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <br>
+    <hr>
+    <br>
+
+    <table border="1">
+        <tbody>
+            <tr>
+                <td>내용</td>
+                <td>내용</td>
+                <td>내용</td>
+                <td rowspan="3">행 병합</td>
+            </tr>
+            <tr>
+                <td colspan="3">열 병합</td>
+            </tr>
+            <tr>
+                <td>내용</td>
+                <td>내용</td>
+                <td>내용</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <br>
+    <hr>
+    <br>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>방이름</th>
+                    <th></th>
+                    <th></th>
+                    <th></th>
+                </tr>
+            </thead>
+        </table>
+</body>
+</html>

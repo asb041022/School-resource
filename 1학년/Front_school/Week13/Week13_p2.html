@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>13주차 PPT 2번</title>
+
+    <style>
+        div {
+            width: 50%; height: 50px;
+            margin: 10px;
+        }
+        .timeSection {
+            display: inline-block;
+        }
+    </style>
+
+</head>
+<body>
+    <div id="timeWrap">
+        <p id="timePrn"></p>
+        <br>
+    </div>
+
+    <div id="birthWrap">
+        태어난 년도 <input type="text" id="birthYear">
+        <button onclick="agecheck()">띠 확인하기</button>
+        <p id="ageBand"></p>
+    </div>
+    <script>
+        function timecheck() {
+            let today = new Date();
+            let weekend = ["일요일", "월요일", "화요일", "수요일", "목요일", "금요일", "토요일"];
+
+            //년월일 부분
+            let date = today.getFullYear() + "년 " + (today.getMonth() + 1) + "월 " + today.getDate() + "일";
+
+            //요일 부분
+            let Week = weekend[today.getDay()]; //요일을 정수로 리턴_getDay() => 해당하는 index를 미리 저장한 weekend에서 찾아서 출력 
+
+            //시분초 부분
+            let time = today.getHours() + "시 " + today.getMinutes() + "분 " + today.getSeconds() + "초 ";
+
+            //출력문
+            document.getElementById("timePrn").innerHTML = date + " (" + Week + "), " + time;
+        
+
+            //초에 따른 배경색 변화
+            let sec = today.getSeconds();
+            if (sec % 2 === 0) {
+                document.getElementById("timePrn").style.backgroundColor = "lightpink";
+            } else {
+                document.getElementById("timePrn").style.backgroundColor = "lightskyblue";
+            }
+        }
+
+        function agecheck(){
+            animal = ["원숭이", "닭", "개", "돼지", "쥐", "소", "호랑이", "토끼", "용", "뱀", "말", "양"]; //나이를 나눈 나머지가 인덱스 번호와 동일
+            let birthYear = document.getElementById("birthYear").value;
+            let birthYearIndex = birthYear%12
+            
+            document.getElementById("ageBand").innerHTML = birthYear + "년 생은 " + animal[birthYearIndex] + "띠 입니다.";
+        }
+    </script>
+</body>
+</html>

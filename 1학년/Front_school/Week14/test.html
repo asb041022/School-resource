@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>14주차 PPT 1번 문제</title>
+    <style>
+        form {
+            width: 25%;
+            border: 1px solid gray;
+            padding: 20px; 
+            margin: 20px;
+        }
+        input {
+            text-align: left;
+        }
+    </style>
+
+    <script>
+        function userInfoRes(){
+            let user_email = document.getElementById('email').value;
+            
+            function mailCheck(){
+                if (user_email.search('@') == -1){
+                    alert("잘못된 입력입니다");
+                    document.getElementById("email").value = '';
+                }
+                else {
+                    let user_name = document.getElementById('name').value.toUpperCase();
+                    let user_tel = document.getElementById('tel').value;
+
+                    let today = new Date();
+                    let year = today.getFullYear();
+                    let mon = today.getMonth() + 1;
+                    let date = today.getDate();
+
+                    let masked_tel = user_tel.substring(0, 4) + "****" + user_tel.substring(8);
+                    
+                    document.write("<h2>회원가입정보</h2>" +
+                        "<p>가입날짜 :" + year + "/" + mon + "/" + date + " </p>" +
+                        "<p>이름 : " +  user_name + "</p>" +
+                        "<p>연락처 : " + masked_tel + "</p>" +
+                        "<p>이메일 : " + user_email + "</p>");
+                }
+            }
+            
+            mailCheck();
+        }
+    </script>
+</head>
+<body>
+    <form>
+        <h2>회원정보입력</h2>
+        <p id="first">이름 <input type="text" id="name" placeholder="영문으로 입력하세요"></p>
+        <p>연락처 <input type="tel" id="tel" placeholder="010-0000-0000"></p>
+        <p>이메일 <input type="email" id="email" placeholder="id@domain"></p><br>
+        <button type="button" onclick="userInfoRes()">완료</button>
+    </form>
+</body>
+</html>

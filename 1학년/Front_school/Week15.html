@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Week15.css">
+    <script src="Week15.js"></script>
+    <title>15주차 과제 제출</title>
+</head>
+<body>
+    <header>
+        <h2>웹프론트엔드 Final Task</h2>
+    </header>
+
+
+    <nav>
+        <a href="/Week10/Week10_p.255_7_HW.html" target="_blank">이미지 동적 변환</a>
+        <a href="/Week12/Week12_p3_1_HW.html" target="_blank">구구단 출력</a>
+        <a href="/Week13/Week13_p1.html" target="_blank">배열 사용 예제</a>
+        <a href="/Week13/Week13_p3.html" target="_blank">CSS3 색이름과 색</a>
+        <a href="/Week14/Week14_p3-1.html" target="_blank">book 객체</a>
+    </nav>
+
+
+    <section>
+        <div class="secWrap">
+            <p id="timePrn"></p>
+            <h2>문제에 답하기</h2>
+            <p>a = 123, b = "45" 일 때, 수식의 결과 값(res)을 쓰시오.</p>
+            
+            <table>
+                <thead>
+                <tr>
+                    <th>번호</th>
+                    <th>수식</th>
+                    <th>res</th>
+                    <th>정답 확인</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>let res = 10 + parseInt(b) + "ab";</td>
+                    <td><input type="text" id="res1"></td>
+                    <td><button onclick="checkAnswer(1)">정답확인</button></td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>let res = (a > 100) ? a : b;</td>
+                    <td><input type="text" id="res2"></td>
+                    <td><button onclick="checkAnswer(2)">정답확인</button></td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+
+    <aside>
+        <div class="asideWrap">
+            <h3>로그인 폼</h3>
+            <form action="">
+                <p>사용자ID: <input type="text"></p>
+                <p>비밀번호: <input type="password"></p>
+                <button type="button">로그인</button>
+                <button type="button"><a href="Week15_Login.html" target="_blank">회원가입</a></button>
+            </form>
+        </div>
+    </aside>
+    <footer>
+        <p>Copyright 2023-2 안새빈 (2333001)</p>
+    </footer>
+</body>
+</html>

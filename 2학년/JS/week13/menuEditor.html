@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>메뉴 편집기</title>
+  <style>
+    .lightblue {background-color: lightblue}
+  </style>
+  <script src="jQuery-3.7.1.js"></script>
+</head>
+<body>
+  <input type="text" id="txt">
+  <button id="add">추가</button>
+  <button id="edit">수정</button>
+  <button id="del">삭제</button>
+  <button id="up">UP</button>
+  <button id="down">DOWN</button>
+  <ul id="menulist">
+  </ul>
+
+  <script>
+    $(function (){
+
+      $("#menulist").on("click", "li", function (){
+        $(this).addClass("lightblue").siblings().removeClass("lightblue");
+      })
+
+      //추가 메서드
+      $("#add").click(function (){
+        let addText = $(":text").val();
+        let menulist = $("#menulist");
+        menulist.append("<li>" + addText + "</li>");
+      })
+
+      //수정 메서드
+      $("#edit").click(function (){
+        $(".lightblue").text($(":text").val());
+      })
+
+      //삭제 메서드
+      $("#del").click(function (){
+        $(".lightblue").remove();
+        //$("li").filter(".lightblue").prev().remove();
+      })
+
+      //UP 메서드
+      $("#up").click(function (){
+        let me = $("li").filter(".lightblue");
+        me.insertBefore(me.prev());
+      })
+
+      //down 메서드
+      $("#down").click(function (){
+        let me = $("li").filter(".lightblue");
+        me.insertAfter(me.next());
+      })
+
+    })
+  </script>
+</body>
+</html>

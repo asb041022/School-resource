@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="jQuery-3.7.1.js"></script>
+    <style>
+        .btn {
+            width : 200px;   height : 30px; font-size: 20px; background-color : grey;
+        }
+        .yellow {
+            background-color : yellow;
+        }
+
+        .skyblue {
+            background-color : lightblue;
+        }
+    </style>
+    <script>
+        $(()=>{
+            
+            $("#wrap").children().eq(0).addClass("yellow");
+            $(".btn").click(function(){
+                $(this).removeClass("skyblue").addClass("yellow");
+                $(this).siblings().removeClass("yellow");
+            })
+
+            $(".btn").hover(
+                function(){
+                    if(!$(this).hasClass("yellow"))
+                    $(this).addClass("skyblue");
+                },
+                function(){
+                    if(!$(this).hasClass("yellow"))
+                        $(this).removeClass("skyblue");
+                }
+            )
+
+
+        })
+    </script>
+    <title>Document</title>
+</head>
+<body>
+    <div id="wrap">
+        <button class="btn">Google</button>
+        <button class="btn">Naver</button>
+        <button class="btn">Daum</button>
+        <button class="btn">Facebook</button>
+        <button class="btn">Youtube</button>
+    </div>
+</body>
+</html>

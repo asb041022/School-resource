@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(function(){
+
+            // content 조작
+            alert($("p").text());
+            alert($("p").html()); //첫번째만 찍힘
+            // 스타일 조작
+            $("#title").css("padding","30px");
+
+            // 체이닝
+            $("#title").css("color","green").css("background-color","#ff0").html("색이 변경된 제목");
+
+            //이벤트 등록
+            $("#btn").on("click mouseover",function(){
+                $("#btn").css("background-color","red").css("border","2px");
+            });
+
+            //전체 선택자
+            $("*").css("border","1px solid blue");
+
+        })
+    </script>
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="title">제목</h1>
+    <p>제이쿼리<strong>입문</strong></p>
+    <p>선택자<strong>학습</strong></p>
+    <p>직접선택자<strong>시험</strong></p>
+    <button id="btn">클릭</button>
+</body>
+</html>

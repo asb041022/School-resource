@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+        function randomInt(){
+            //1부터 9까지의 범위 안에서 임의의 정수 생성
+            let n1 = Math.random() * 9; //0.0~0.9999999~에다 *9를 넣으면 0.0~8.999~
+            let n2 = Math.floor(n1) +  1; //0 ~ 8까지이기 때문에 +1 //floor => 소수점 아래를 버려줌
+            return n2; //n2를 리턴할게요
+
+            //return Math.floor(Math.random()*9) + 1; //한줄로도 가능
+        }
+    </script>
+
+</head>
+<body>
+    
+    <script>
+        let ques = randomInt() + "*" + randomInt(); //함수 호출로 랜덤 * 랜덤 모양 만듬
+        console.log(ques);
+        let user_ans = parseInt(prompt(ques + "결과는?"));
+        let ans = eval(ques);
+
+        if (ans == user_ans) {
+            document.write("정답입니다");
+        }
+        else {
+            document.write("틀렸습니다.")
+        }
+        document.write(ques + "=" + ans);
+ 
+        
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seating Chart</title>
+  <style>
+    table {
+      border-collapse: collapse;
+    }
+
+    td {
+      border: 1px solid gray;
+      padding: 5px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Seating Chart</h1>
+
+  <script>
+    // Get number of visitors and seats per row
+    var numVisitors = parseInt(prompt("Enter the number of visitors (default is 25):") || "25");
+    var numSeats = parseInt(prompt("Enter the number of seats per row (default is 5):") || "5");
+
+    var seatingChartDiv = document.createElement('div');
+    document.body.innerHTML += "<div id='seatingChart'></div>"; // Creating seatingChartDiv
+    var seatingChartDiv = document.getElementById('seatingChart');
+
+    var table = document.createElement('table');
+    var tbody = document.createElement('tbody');
+
+    var rowNum = 1;
+    var tdContent = '';
+
+    for (var i = 1; i <= numVisitors; i++) {
+      if ((i - 1) % numSeats === 0) {
+        tdContent += '<tr><td>Row ' + rowNum + '</td>';
+        rowNum++;
+      }
+      tdContent += '<td>' + i + '</td>';
+    }
+
+    tbody.innerHTML = tdContent;
+    table.innerHTML = tbody.outerHTML;
+    seatingChartDiv.innerHTML = table.outerHTML;
+  </script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {height: 10000px; width: 5000px;}
+        #wrap {position: fixed; border : 1px solid red;}
+    </style>
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(document).ready(function(){
+
+            $(window).on("scroll", function(){     
+                $(".top").text( $(this).scrollTop() );
+                $(".left").text( $(this).scrollLeft() );      
+            })
+            
+        })
+        
+    </script>
+
+    <title>Document</title>
+</head>
+<body>
+    <div id="wrap">
+        <h1>scroll</h1>
+        <h3>scrollTop: <span class="top"></span>px</h3>
+        <h3>scrollLeft: <span class="left"></span>px</h3>
+    </div>
+</body>
+</html>
+
+
+
+
+
+
+
+

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>14주차 PPT 2번 문제</title>
+    <script>
+        function randomInt(){
+            let n1 = Math.random() * (45-1); //0.0 ~ 0.9정도
+            let n2 = Math.floor(n1) + 1;
+            return n2;
+        }
+    </script>
+</head>
+<body>
+    <h2>로또번호</h2>
+    <button onclick="Lotto()">생성</button>
+    <p id="result"></p>
+
+    <script>
+        function Lotto() {
+            let res_arr =[];
+
+            while (res_arr.length < 6) {
+                let newInt = randomInt();
+                let same = false;
+
+                for (let i=0; i < res_arr.length; i++){
+                    if (res_arr[i] === newInt){
+                        same = true;
+                        break;
+                    }
+                }
+                if (!same) {
+                        res_arr.push(newInt);
+                }
+            }
+            document.getElementById('result').innerHTML = res_arr.join(", ");
+        }
+    </script>
+</body>
+</html>

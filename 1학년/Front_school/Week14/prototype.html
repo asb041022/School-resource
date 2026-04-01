@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>프로토타입</title>
+
+    <script>
+        function Calc(x,y){
+            this.x = x;
+            this.y = y;
+            this.product = function(){
+                return this.x * this.y;
+            }
+            this.division = function(){
+                return this.x / this.y;
+            }
+        }
+    </script>
+
+</head>
+<body>
+    <script>
+
+        let first = new Calc(2, 20);
+        document.write(first.product() + "<br>");
+        
+        let second = new Calc(5, 17);
+        document.write(second.product() + "<br>");
+    </script>
+</body>
+</html>

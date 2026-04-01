@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <script>
+        let x; //전역변수
+
+        function f(){ //함수선언 + 함수명(매개변수) + 함수 내용
+            let y; //지역변수
+            x = 10; //전역 = 어디서든 쓸 수 있어
+            y = 20; //지역 = 선언한 함수 안에서만
+            z = 30; //전역 => 선언 없이 바로 만들어진 변수
+            const a = 100; //상수 = 읽기 전용 변수
+            //a = a * 5 //ERROR => a값을 읽기만 가능한거지 a에 5를 곱해 다시 a에 저장하는건 불가능
+
+            if(y==20){
+                let b = 40; //블록변수 = if while... 안에서 생성됨 => 이 블록 안에서만 사용 가능
+                document.writeln("전역변수 x  " + x);
+                document.writeln("지역변수 y  " + y);
+                document.writeln("전역변수 z  " + z);
+                document.writeln("블록변수 b  " + b); //접근 가능
+                document.writeln("<br>");
+            }
+            document.writeln("전역변수 x  " + x);
+            document.writeln("지역변수 y  " + y);
+            document.writeln("전역변수 z  " + z);
+            //document.writeln("블록변수 b  " + b); //접근 불가 (if문 밖이라)
+            document.writeln("<br>");
+        }
+    </script>
+
+</head>
+<body>
+    <script>
+        f(); //함수 호출
+        document.writeln("전역변수 x  " + x);
+        //document.writeln("지역변수 y  " + y); //접근 불가 (함수 밖이라서)
+        document.writeln("전역변수 z  " + z);
+        //document.writeln("블록변수 b  " + b); //접근 불가 (if문 밖이라)
+    </script>    
+</body>
+</html>

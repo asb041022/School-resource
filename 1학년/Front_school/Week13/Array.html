@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>배열 문자열화 join 함수</title>
+</head>
+<body>
+    <script>
+        let line1 = new Array("부평", "부천", "소사", "역곡", "구로")
+        let line2 = new Array("신도림", "도림천", "양천구청", "신정네거리", "까치산")
+        let res;
+
+        res = line1.join("-");
+        console.log(res);
+        
+        res = line2.toString();
+        console.log(res);
+        
+        res = line2.concat(line1);
+        console.log(res);
+        
+        res = line1.slice(1,3);
+        console.log(res);
+        
+        line2.reverse();
+        console.log(res);
+        
+        line1.sort();
+        console.log(res);
+    </script>
+</body>
+</html>

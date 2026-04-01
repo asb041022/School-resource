@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(function(){
+            $("#inner_wrap").find("#txt1").css("background-color", "yellow"); //하위 요소에서 탐색
+            $("#inner_wrap p").filter("#txt2").css("background-color", "lightblue"); //matched collection 중 탐색
+        });     
+    </script>
+    <title>Document</title>
+</head>
+<body>
+    <div id="outer_wrap">
+        <h1>콘텐츠탐색선택자</h1>
+        <section id="inner_wrap">
+            <p id="txt1"><strong>내용2-1</strong></p>
+            <p id="txt2"><span>내용2-2</span></p>
+            <p id="txt3"><span>내용2-3</span></p>
+        </section>
+    </div>
+</body>
+</html>

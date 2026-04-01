@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(function(){
+            $("li").on("click", function() {
+                $(this).css("background-color", "pink");    
+            });
+        })
+    </script>
+    <title>Document</title>
+</head>
+<body>
+    <h1>직접 선택자</h1>
+    <ul>
+        <li>전체 선택자</li>
+        <li>아이디 선택자</li>
+        <li>클래스 선택자</li>
+        <li>요소 선택자</li>
+        <li id="group">그룹 선택자</li>
+        <li>종속 선택자</li>
+    </ul>
+</body>
+</html>

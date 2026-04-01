@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>회원가입</title>
+</head>
+<body>
+    <h1>회원 가입을 환영합니다.</h1>
+    <form>
+        <fieldset>
+            <legend>사용자 정보</legend>
+            <ul>
+                <li>아이디<input type="text" placeholder="4자~10자 사이, 공백없이"></li>
+                <li>이메일<input type="email"></li>
+                <li>비밀번호<input type="password" placeholder="문자와 숫자, 특수 기호 포함"></li>
+                <li>비밀번호 확인<input type="password"></li>
+                <li>가입 경로
+                    <select>
+                        <option value="0">블로그</option>
+                        <option value="1">검색</option>
+                        <option value="2">SNS</option>
+                        <option value="3">기타</option>
+                    </select>
+                </li>
+                <li>메모
+                    <textarea cols="30" rows="3" placeholder="남길 말씀이 있다면 여기에..."></textarea></li>
+            </ul>
+        </fieldset>
+        <fieldset>
+            <legend>이벤트와 새로운 소식</legend>
+            <div>
+                <label><input type="radio" name="email-check" checked> 메일 수신</label>
+                <label><input type="radio" name="email-check"> 메일 수신 안 함</label>
+            </div>
+        </fieldset>
+        <br>
+        <button type="submit">가입하기</button>
+        <button type="button">취소</button>
+    </form>
+</body>
+</html>

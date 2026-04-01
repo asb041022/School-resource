@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(function(){
+            $("a[target]").css("background-color", "yellowgreen");
+            $("a[target = _blank]").css("color", "white");
+            $("a[href $= net]").css("color", "blue");
+            $("a[href *= ac]").css("color", "red");
+        });     
+    </script>
+    <title>Document</title>
+</head>
+<body>
+    <p><a href="https://www.naver.com" target="_self">Naver</a></p>
+    <p><a href="https://google.co.kr" target="_blank">Google</a></p>
+    <p><a href="https://www.daum.net">Daum</a></p>
+    <p><a href="https://www.bc.ac.kr">BC_Uni</a></p>
+</body>
+</html>

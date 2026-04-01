@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let x = 1, y = 3, z=3, w=4;
+        y = x++;
+        z += x;
+        w = (w>3) ? w-3: 3-w;
+        document.write(x);
+        document.write(y);
+        document.write(z);
+        document.write(w);
+        document.writeln("<br>");
+    </script>
+    <script>
+        let a="123", b="45";
+        a=parseInt(a) + parseInt(b);
+        document.write(a);
+        document.writeln("<br>");
+        document.write(b)
+    </script>
+    <script>
+        let c="123", d="45";
+        c = 10 + c + d;
+        document.write(c);
+        document.writeln("<br>");
+        document.write(d)
+    </script>
+    <script>
+        let e="123", f="45";
+        f =10 + parseInt(e)+"ab";
+        document.write(e);
+        document.writeln("<br>");
+        document.write(f)
+    </script>
+</body>
+</html>

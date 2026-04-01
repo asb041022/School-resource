@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        .reverse{background-color: black; color: white;}
+    </style>
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(function(){
+            $("h1").on("click", function(){
+                $(this).text( $(this).text() + "+");
+            });
+            $("h1").hover(
+                function(){ $(this).addClass("reverse"); },    // mouseover인경우
+                function(){ $(this).removeClass("reverse");}  // mouseout인경우
+            );
+        })
+        
+    </script>
+    <title>hover example</title>
+</head>
+<body>
+    <h1>header-0</h1>
+    <h1>header-1</h1>
+    <h1>header-2</h1>  
+</body>
+</html>
+
+
+
+
+
+
+
+

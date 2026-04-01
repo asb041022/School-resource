@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(function(){
+            var style1 = {"background-color":"yellow", "border": "2px"};
+            var style2 = {"background-color":"green", "border": "2px"};
+            // each
+            $(".city").each(function(i, obj){   // city class 의수만큼반복실행
+                obj.innerHTML += ' is beautiful';
+                //obj.css("background-color", "yellowgreen");  //obj => HTMLelement
+                $(obj).css("background-color", "yellowgreen");
+            });
+        });
+    </script>
+    <title>Document</title>
+</head>
+<body>
+    <h3 class="city">Seoul</h3> <!--index0 -->
+    <h3 class="city">London</h3>      <!--index1 -->
+    <h3 class="city">Tokyo</h3>      <!--index2 -->
+    <h3 class="city">Paris</h3>  
+</body>
+</html>

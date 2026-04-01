@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        .edit{width: 500px; height: 300px;}
+    </style>
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(function(){
+
+            $(".edit").on({
+                "keyup" : function(){
+                    let noChar = $(this).val().length;
+                    $("#noChar").text(""+noChar)},
+                "keydown": function(){
+                    let noChar = $(this).val().length;
+                    if (noChar >= 50) return false;
+            }});
+        })
+        
+    </script>
+    <title>hover example</title>
+</head>
+<body>
+    <h1>글쓰기 창</h1>
+    <div>
+        <p>글자수 : <span id="noChar"></span>/50</p>
+        <textarea id="edit" class="edit"></textarea>  
+    </div>
+</body>
+</html>
+
+
+
+
+
+
+
+

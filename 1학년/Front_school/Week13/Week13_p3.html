@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>13주차 PPT 3번</title>
+
+    <style>
+        #color div {
+            display: inline-block;
+            width: 100px; height: 50px;
+            text-align: center; /*가로로 중앙*/
+            line-height: 50px; /*세로로 중앙 (줄높이 = div 높이)*/
+        }
+        #color {
+            display: flex;
+        }
+    </style>
+
+</head>
+<body>
+    <div id="color"></div>
+
+    <script>
+        let colorNames= ["maroon", "red", "orange", "yellow", "olive", "purple", "fuchsia", "lime",
+        "green", "navy", "blue", "aqua", "teal", "black", "silver", "gray"]
+
+        let color = document.getElementById("color");
+
+        for (let i=0; i < colorNames.length; i++){
+            let newDiv = document.createElement("div");
+            newDiv.textContent = colorNames[i];
+            newDiv.style.backgroundColor = colorNames[i];
+            newDiv.style.newDiv = "inline-block";
+            color.appendChild(newDiv);
+        }
+    </script>
+</body>
+</html>

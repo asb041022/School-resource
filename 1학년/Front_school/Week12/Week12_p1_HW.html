@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>12주차 PPT_문제1</title>
+</head>
+<body>
+    <script>
+        let weight = parseFloat(prompt("체중 입력(kg)"));
+        let height = parseFloat(prompt("키 입력(m)"));
+
+        let bmi = weight / (height*height);
+        console.log("bmi" +bmi);
+        console.log("무게" +weight);
+        console.log("키" + height);
+
+
+        if (bmi < 18.5) {
+            document.write("당신은 저체중입니다.");
+        } else if (bmi >= 18.5 && bmi < 25) {
+            document.write("당신은 정상체중입니다.");
+        }  else if (bmi >= 25 && bmi <30) {
+            document.write("당신은 과체중입니다.");
+        } else {
+            document.write("당신은 비만입니다");
+        }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>이미지바꾸기</title>
+    <style>
+        p {display: flex;}
+        .large {margin: 0; padding: 0; width:600px; height:400px}
+        .small {margin: 0; padding: 0; width:150px; height:100px}
+    </style>
+
+</head>
+<body>
+    <h1>이미지 뷰어</h1>
+    <p><img src="images/pic_1.jpg" id ="cup_img_large" class="large"></p>
+    <p class="list">
+    </p>
+    <button onclick="loadImageFromServer();">이미지 목록 받아오기</button>
+    <script>       
+        let elem = document.querySelector("#cup_img_large");
+        let p = document.querySelector(".list");
+        let imgArray;
+        p.onclick = function(e){
+            img = e.target;
+            elem.setAttribute("src", img.getAttribute("src"));
+        }
+
+        function loadImageFromServer(){
+            const xhr = new XMLHttpRequest();
+            // 비동기 방식으로 Request를 오픈한다
+            xhr.open('GET', 'http://127.0.0.1:5500/week8/imageSet_1.json');
+            // Request를 전송한다
+            xhr.send();
+            // Event Handler 상태 변화 체크
+            xhr.onreadystatechange = function () {
+            // 서버 응답 완료 
+                if (xhr.readyState !== XMLHttpRequest.DONE) return;
+                // 상태코드가 200 OK 이면
+                if (xhr.status === 200) {
+                    imgArray = JSON.parse(xhr.responseText);
+                    for (let x of imgArray)
+                    {
+                        let imgNode = document.createElement("IMG");
+                        imgNode.setAttribute("src",x.url);
+                        imgNode.className="small";
+                        p.appendChild(imgNode);
+                    }
+                        
+                } else {
+                    console.log(`[${xhr.status}] : ${xhr.statusText}`);
+                }
+            };
+        }
+    </script>
+</body>
+</html>

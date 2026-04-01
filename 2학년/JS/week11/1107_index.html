@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(function(){
+            var style1 = {"background-color":"yellow", "border": "2px"};
+            var style2 = {"background-color":"green", "border": "2px"};
+            //목록의 처음과 끝
+            //$("#menu li:first").css(style1);      // 목록의 처음 : 항목1
+            //$("#menu li:last").css(style2);         // 목록의 끝 : 항목7                                           
+            
+            
+            /* 짝수 홀수 */
+            //$("#menu li:even").css(style1);      // 짝수 인덱스 항목 : 항목2,4,6
+            //$("#menu li:odd").css(style2);         // 홀수 인덱스 항목 : 항목1,3,5,7    
+
+            /* index */
+            //$("#menu li:eq(3)").css(style1);      // 인덱스가 3인 항목 : 항목 3
+            //$("#menu li:gt(3)").css(style2);      // 3보다 큰 인덱스 항목 : 항목 4,5,6,7    
+            //$("#menu li:lt(3)").css(style2);      // 3보다 작은 인덱스 항목 : 항목 1,2 
+
+            $("li").slice(3,6).css(style1);         //3~5 까지의 li (0부터 시작)
+            $("li:first-of-type").css(style2);       // li중 처음
+            $("li:last-of-type").css(style2);       //li 중 마지막
+            $("li:nth-child(2)").css(style1);        //li 중 두번째
+        });
+    </script>
+</head>
+<body>
+    <div id="wrap">
+        <h3>위치탐색 선택자</h3>
+        <ul id="menu">
+            <li>항목1</li>
+            <li>항목2</li>
+            <li>항목3</li>
+            <li>항목4</li>
+            <li>항목5</li>
+            <li>항목6</li>
+            <li>항목7</li>
+        </ul>
+    </div>
+</body>
+</html>

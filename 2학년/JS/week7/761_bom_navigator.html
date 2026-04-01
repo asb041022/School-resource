@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOM Navigator</title>
+</head>
+<body>
+    <table border="1">
+        <tr><td>프로퍼티</td><td>값</td></tr>
+        <script>
+            var print = '';
+            for (let key in navigator){ // navigator 객체의 모든 속성 출력
+                print += '<tr><td>' + key + '</td><td>' + navigator[key] + '</td></tr>';
+            }
+            document.write(print);
+        </script>
+    </table>  
+</body>
+</html>

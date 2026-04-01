@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>슬라이스</title>
+</head>
+<body>
+    <script>
+        let every = "Boys_and_Girls";
+        let res;
+
+        res = every.indexOf("s");
+        console.log(res);
+        res = every.indexOf("m");
+        console.log(res);
+        
+        res = every.slice(5,8);
+        console.log(res);
+        res = every.slice(5,-3);
+        console.log(res);
+        
+        res = every.substring(5,8);
+        console.log(res);
+        res = every.substring(5,-3);
+        console.log(res);
+        
+        
+        res = every.substr(5,3);
+        console.log(res);
+        
+        res = every.replace("and", "or");
+        console.log(res);
+        let sub = every.split("_");
+        for (let i=0; i<sub.length; i++){
+            console.log(i + "=>" + sub[i]);
+        }
+
+    </script>
+</body>
+</html>

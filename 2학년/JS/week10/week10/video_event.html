@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>비디오 원본 크기로 출력</h3>
+    <hr>
+    <video id="video" width="100" height="100" >
+        <source src="media/bear.mp4"  type="video/mp4">
+        웹 브라우저가 video 태그를 지원하지 않습니다.
+    </video>
+    <button onclick="resize()">비디오원본 크기로</button>
+    <script>
+        let video = document.getElementById("video");
+        video.onloadedmetadata = function f(e) {
+            console.log(video.videoWidth + "x" + video.videoHeight);     
+        }
+        video.onended = function (e) {
+            document.body.style.backgroundColor="yellow";
+        }
+        function resize(){
+            video.width = video.videoWidth;
+            video.height = video.videoHeight;
+        }
+    </script>
+</body>
+</html>

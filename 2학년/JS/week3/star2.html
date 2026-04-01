@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>별찍기_재귀함수</title>
+</head>
+<body>
+    <script>
+        var input = prompt("정수를 입력하세요");
+        var numstars = parseInt(input);
+        var star = 1;
+
+        if (isNaN(numstars) || numstars < 0){
+            document.write("입력 오류입니다.")
+        }
+        else {
+            printStars();
+        
+        //var star = 1; //여기서 쓰면 undefined => printStars() 앞에서 정의해야함
+        }
+
+        function printStars(star){
+            for (let i = 1; i < star + 1; i++)
+                document.write("★");
+            
+            document.write("<br>");
+
+            numstars++;
+            if (star > numstars) return;
+            printStars();
+        }
+
+    </script>
+</body>
+</html>

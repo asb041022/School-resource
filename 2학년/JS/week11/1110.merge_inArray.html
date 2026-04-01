@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(function(){
+            
+            let arr1 = ["서울", "부산", "제주"];
+            let arr2 = ["경기", "충청", "강원"];
+            $.merge(arr1, arr2);     // 두 배열을 합쳐서 arr1에 저장
+                   
+            document.body.innerHTML += "<h3>배열요소 : " + arr1 + "</h3>";
+            let data = prompt(arr1 + " 중 하나를 입력하세요.");
+            let idx_Num = $.inArray(data, arr1);
+            document.body.innerHTML += (data + "의 인덱스는 " + idx_Num)
+        });     
+    </script>
+    <title>Document</title>
+</head>
+<body>
+
+</body>
+</html>

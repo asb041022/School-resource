@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(
+            function(){
+                $("#btn1").click(function(){
+                    //class 선택자
+                    $(".red").removeClass("red").addClass("blue");
+                })
+                $("#btn2").on("click mouseover", function(){
+                    //그룹 선택자
+                    $(".red, #four").removeClass("red").addClass("blue");
+                })
+            }
+        )
+    </script>
+    <title>Document</title>
+    <style>
+        .red  { color: red; }
+        .blue { color: blue; }
+        .green  { color: green; }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Cities</h1>
+        <ul>
+          <li id="one" class="red">Seoul</li>
+          <li id="two" class="red">London</li>
+          <li id="three" class="red">Newyork</li>
+          <li id="four">Tokyo</li>
+        </ul>
+      </div>
+      <button id="btn1">class선택자</button>
+      <button id="btn2">그룹 선택자</button>
+</body>
+</html>

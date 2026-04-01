@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>12주차PPT_문제3</title>
+
+    <style>
+        div{
+            text-align: center;
+            display: inline-block;
+            border: 2px solid blue;
+            margin: 10px;
+            padding: 15px;
+        }
+        h3{
+            color: blue;
+        }
+    </style>
+
+</head>
+<body>
+    <script>
+        document.write("<h2>구구단</h2>")
+
+        for(let i=1; i<=9; i++){ //i=몇단까지인지
+            document.write("<div>");
+                document.write("<h3>" + i + "단" + "</h3>");
+                document.write("<br>");
+                for(let j=1; j<=9; j++){ //i를 어디까지 곱할건데?
+                    document.write(i + "X" + j + "=" + i*j);
+                    document.write("<br>");
+                }
+            document.write("</div>");
+            }
+    </script>
+</body>
+</html>

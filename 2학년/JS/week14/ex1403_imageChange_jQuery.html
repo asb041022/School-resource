@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        html {
+            display: table;
+            margin: auto;
+        }
+        body {
+            display: table-cell;
+            vertical-align: middle;
+        }
+        h1 {
+            text-align: center;
+        }
+        p {display: flex;}
+        
+        .large {margin: 0; padding: 0; width:600px; height:400px}
+        .small {margin: 0; padding: 0; object-fit: cover; width:150px; height:100px}
+        .list  {overflow:hidden; margin: 0; padding:0; width:600px; height:100px; position: relative;}
+        .imagelist { margin: 0; padding:0; width:1200px; height:100px;  }
+        .arrow-left { overflow: hidden; position: absolute; cursor: pointer; 
+                      width: 32px; height: 32px; left: 4px; top: 50%; margin-top: -16px; 
+                      background: url("images/arrows.png") left top no-repeat;  display: inline;}
+        .arrow-right { overflow: hidden; position: absolute; cursor: pointer; 
+                       width: 32px; height: 32px; left: 560px; top: 50%; margin-top: -16px; 
+                       background: url("images/arrows.png") right top no-repeat;  display: inline;}
+    </style>
+    <title>이미지 뷰어</title>
+    <script src="jQuery-3.7.1.js"></script>
+    <script>    
+       $(function(){
+            let first_img_index = 0;
+            let max_img = $(".imagelist").children.length-4;
+            $(".small").click(function(){
+                $(".arrow-left").click(function(){
+                    if (-- first_img_index < 0)
+                        first_img_index = 0;
+                    else
+                        $(".imagelist").animate({"margin-left" : "+=150px"},1000,"swing");
+                })
+
+                $(".arrow-right").click(function(){
+                    first_img_index --;
+                    if (++ first_img_index > 4)
+                        first_img_index = 4;
+                    else
+                        $(".imagelist").animate({"margin-left" : "-=150px"},1000,"swing");
+                })
+                $(".large").hide().attr("src",$(this).attr("src")).fadeIn(1000, "swing");
+                //$(".large").attr("src",$(this).attr("src"));
+                //$(".large").fadeIn(1000, "swing");
+            });
+        }
+       )   
+    </script>
+
+
+</head>
+<body>
+    <h1>이미지 슬라이더</h1>
+    <p><img src="images/pic_1.jpg" id ="cup_img_large" class="large"></p>
+    
+    <div class="list">
+        <p class="imagelist">
+            <img src="images/pic_1.jpg" id ="cup_img" class="small">
+            <img src="images/pic_2.jpg" id ="cup_img" class="small">
+            <img src="images/pic_3.jpg" id ="cup_img" class="small">
+            <img src="images/pic_4.jpg" id ="cup_img" class="small">
+            <img src="images/pic_5.jpg" id ="cup_img" class="small">
+            <img src="images/pic_6.jpg" id ="cup_img" class="small">
+            <img src="images/pic_7.jpg" id ="cup_img" class="small">
+            <img src="images/pic_8.jpg" id ="cup_img" class="small">
+        </p>
+        <div class="arrow-left"></div>
+        <div class="arrow-right"></div>
+    </div>
+</body>
+</html>
+

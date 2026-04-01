@@ -1,0 +1,66 @@
+h3, li {
+    color: brown;
+}
+p {
+    font-size: 20px;
+}
+div {
+    margin: 30px;
+    padding: 20px;
+}
+
+.score {
+    border: 2px solid black;
+}
+.keyWord {
+    color: darkolivegreen;
+}
+
+#list {
+    background-color: mistyrose;
+    height: 100px;
+}
+
+#al {
+    font-weight: bold;
+}
+
+p > strong {
+    background-color: yellow;
+}
+
+ul > li > strong {
+    color: darkorange;
+    
+}
+
+div.keyWord {
+    width: 500px;
+    background-color: lightblue;
+}
+
+li:hover {
+    background-color: yellowgreen;
+}
+
+li:nth-child(odd) {
+    font-style: italic;
+}
+
+#login {
+    border: 2px dashed red;
+    width: 700px;
+    border-radius: 10px 20px 30px 40px;
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+input[type=text] {
+    background-color: yellow;
+}
+a:link {
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+    color: orange;
+}

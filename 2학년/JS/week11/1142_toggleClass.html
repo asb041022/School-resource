@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        .yellow{background-color: yellow;}
+        .lightblue{background-color: lightblue;}
+        </style>
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(function(){
+
+            $("#btn1").click(function(){
+                $("li:first-of-type").removeClass("lightblue").addClass("yellow");
+            });
+            $("#btn2").click(function(){
+                $("li:last-of-type").toggleClass("yellow");
+            });
+        });     
+    </script>
+    <title>Document</title>
+</head>
+<body>
+    <h1>addClass, removeClass, toggleClass</h1>
+    <button id="btn1">changeColor</button>
+    <button id="btn2">toggleClass</button>
+    <ul id="list1">
+        <li class="lightblue">내용1-1</li>
+        <li class="yellow">내용1-2</li>
+    </ul>
+</body>
+</html>

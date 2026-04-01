@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>박스모델</title>
+
+    <style>
+        div {
+            background: lightcyan;
+            border: 3px dashed black;
+            margin: 30px; padding: 30px;
+            border-radius: 10px;
+        }
+        #box1 {
+            border: 5px double;
+            text-align: center;
+            cursor: pointer;
+        }
+        .cat {
+            background: lightyellow;
+            padding: 20px; margin: 30px;
+            border: 15px groove lightgreen;
+            cursor: zoom-in;
+        }
+
+        #bgImg {
+            border: 5px solid black;
+            width: 730px; height: 420px;
+            text-align: center;
+            
+            /*배경부분*/
+            background-color: lightsteelblue;
+            background-image: url(../Media/1.png);
+            background-repeat: no-repeat;
+            /*background-repeat: repeat-x; /*x축만 반복 = 가로로*/
+            /*background-repeat: repeat-y; /*y축만 반복 = 세로로*/
+            background-size: 200px 150px; /*가로 세로 순서*/
+            background-position: center center; /*가로 세로 순서*/
+            /*background-position: left bottom; /*가로 세로 순서*/
+
+            /*div 그림자*/
+            box-shadow: 30px 20px 10px darkgrey; /*수평(오른쪽으로 이동) 수직(아래로 이동) 번짐*/
+        }
+        #bgImg>p {
+            font-size: 30px;
+        }
+        #bgImg>p:hover {
+            cursor: pointer;
+            font-size: 30px;
+            color: white;
+            text-shadow: 5px 5px 5px green; /*수평(오른쪽으로 이동) 수직(아래로 이동) 번짐*/  
+        }
+    </style>
+
+</head>
+<body>
+    <h2>박스 모델과 시각적 효과</h2>
+    <hr>
+    <div id="box1">
+        <h3>박스 모델</h3>
+        <p>margin 30px, padding 20px, border 5px의 빨간색 점선</p>
+        <hr>
+        <img src="../Media/mio.png" alt="고양이 얼굴 이미지" class="cat">
+    </div>
+    <div id="bgImg">
+        <p>배경 이미지</p>
+    </div>
+    <div></div>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(function(){
+
+            $("#list_1").parent().css("border", "1px solid blue");          //부모 ==> <UL>
+            $("#list_1").parents().css("color", "red");                     //상위 모든 요소 
+            $("#list_1").parents("div").css("background-color", "yellow");  // 상위 모든 요소중 div
+
+        });
+    </script>
+</head>
+<body>
+    <div id="wrap">
+        <h3>인접관계선택자</h3>
+        <li> 리스트1
+            <ul id="wrap">
+                <li id="list_1">리스트1-1</li>
+                <li id="list_2">리스트1-2</li>
+            </ul>
+        </li> 
+        <li>리스트2</li>
+        <li>리스트3</li>
+    </div>
+</body>
+</html>

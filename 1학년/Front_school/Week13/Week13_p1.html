@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>13주차 PPT 1번</title>
+
+    <style>
+        div{
+            border: 1px solid gray;
+            width: 50%;
+        }
+        button,p {
+            display: inline-block;
+            margin: 15px;
+        }
+        button {
+            width: 150px;
+        }
+    </style>
+
+</head>
+<body>
+    <div>
+        <button onclick="arrayBase()">배열 요소 입력</button>
+        <p id="baseRes"></p>
+        <br>
+        
+        <button onclick="arrayPlus()">배열 요소의 합</button>
+        <p id="plusRes"></p>
+        <br>
+
+        <button onclick="arrayMax()">배열 요소 중 큰 값</button>
+        <p id="maxRes"></p>
+        <br>
+        
+        <button onclick="arrayReverse()">배열 역순 출력</button>
+        <p id="reverseRes"></p>
+    </div>
+    <script>
+        let arr = new Array();
+
+        function arrayBase(){
+            let i = 0;
+
+            while(true){
+                let n = parseInt(prompt((i+1) + "번째 정수 입력")); //입력받고나서
+                if(n == 0){
+                    break
+                }
+                else {
+                    if(n == null || isNaN(n)){
+                        alert("잘못된 입력입니다");
+                    }
+                    else{
+                        arr[i] = n; //i번째 배열에 넣은 후
+                        i++ //i값 1 증가
+                    }
+                }
+            }
+            document.getElementById("baseRes").innerHTML = "[" + arr + "]";
+        }
+
+        function arrayPlus(){
+            let sum=0;
+            for (let i=0; i < arr.length; i++){
+                sum += arr[i];
+            }
+            document.getElementById("plusRes").innerHTML = sum;
+        }
+
+        function arrayMax(){
+            arr = arr.sort();
+            //document.getElementById("maxRes").innerHTML = arr; 확인
+            document.getElementById("maxRes").innerHTML = arr[arr.length-1];
+            
+        }
+
+        function arrayReverse(){
+            arr = arr.reverse();
+            document.getElementById("reverseRes").innerHTML = "[" + arr + "]";
+        }
+    </script>
+</body>
+</html>

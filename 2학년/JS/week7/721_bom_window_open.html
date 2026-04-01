@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>윈도우 열기 예제</title>
+</head>
+<body>
+    option 사용<br>
+    <button onclick="window.open()">빈 윈도우</button><br>
+    <button onclick='window.open("http://www.naver.com","myWin","toolbar=yes");'>이름과 툴바를 가진 윈도우</button><br>
+    <button onclick='window.open("http://www.naver.com","myWin","left=10,top=10,width=300,height=400");'>300x400사이즈의 이름을 가진 윈도우</button><br>
+
+    _self 윈도우와 _blank 윈도우 차이점<br>
+    <button onclick='window.open("http://www.naver.com","_self");'>현재 윈도우(_self)</button><br>
+    <button onclick='window.open("http://www.naver.com","_blank");'>새 윈도우(_blank)</button><br>
+    
+    제목가진 윈도우와 제목없는 윈도우 차이점<br>
+    <button onclick='window.open("http://www.naver.com","", "left=10,top=10,width=300,height=400");'>제목없는 윈도우</button><br>
+    <button onclick='window.open("http://www.naver.com","myWin", "left=10,top=10,width=300,height=400");'>제목가진 윈도우</button><br>
+</body>
+</html>

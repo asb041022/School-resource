@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>별찍기</title>
+</head>
+<body>
+    <script>
+        var input = prompt("정수를 입력하세요");
+        var stars = parseInt(input);
+
+        if (isNaN(stars) || stars<0){
+            document.write("입력 오류입니다.")
+        }
+        else {
+            printStars();
+        }
+
+        function printStars(){
+            for (let i = 1; i < stars + 1; i++){
+                for (let j=0; j < i; j++){
+                    document.write("★");
+                }
+                document.write("<br>");
+            }
+        }
+
+    </script>
+</body>
+</html>

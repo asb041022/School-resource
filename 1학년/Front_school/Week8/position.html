@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>배치</title>
+
+    <style>
+        *{margin: 0; padding: 0;}
+        div {
+            border: 1px solid green;
+            height: 500px; width: 500px;
+            position: absolute;
+            /*p2에 절대배치를 쓰려면 미리 부모태그를 절대배치로 위치를 잡아줘야함
+                => 자식태그는부모태그 기준으로 절대배치가 이루어지기 때문에*/
+        }
+        div>p {
+            width: 200px; height: 100px;
+            background-color: lightyellow;
+            border: 1px solid green;
+        }
+        #p1:hover {
+            position: relative;
+            left: 30px; top: 30px;
+        }
+        #p2 {
+            position: absolute;
+            z-index: -1; /*인덱스 번호가 낮음 => 겹칠때 아래로 깔림 / 수직으로 쌓을때 사용*/
+            right: 50px; bottom: 150px; /*부모태그 기준으로 오른쪽에서 50, 아래에서 150*/
+        }
+        #p6 {
+            position: absolute;
+            z-index: 2;
+            right: 100px; bottom: 100px;
+            background-color: aquamarine;
+        }
+        #p3 {
+            position: fixed;
+            left: 0; bottom: 0; width: 100%; /*바닥에 깔아두고 창크기에 맞춰요 => 부모태그 기준 X*/
+        }
+        #p4 {
+            float: right;
+            /*부모 태그 안에서 왼쪽 오른쪽 둘중 한곳에 붙음
+                => 다른 태그에 float 영향이 가는걸 취소할때는 clear:left/right*/
+        }
+        #p5 {
+            overflow: hidden; /*화면 밖으로 넘어가면 없애요*/
+            overflow: scroll; /*넘어가는건 스크롤 막대가 뜸 => 좌우와 상하 스크롤 둘다 무조건 생김*/
+            overflow: auto; /*필요한 스크롤만 생기도록 자동으로*/
+        }
+    </style>
+
+</head>
+<body>
+    <h1>Position 배치방법</h1>
+    <hr>
+    <div>
+        <p id="p1">p1 상대배치</p>
+        <p id="p2">p2 절대배치</p>
+        <p id="p3">p3 고정배치</p>
+        <p id="p4">p4 유동배치</p>
+        <p id="p5">p5 overflow|overflow|overflow|overflow|overflow|overflow|
+                      overflow|overflow|overflow|overflow|overflow|overflow|</p>
+        <p id="p6">p6 </p>
+    </div>
+</body>
+</html>

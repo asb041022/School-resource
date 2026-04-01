@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(function(){
+            $("#wrap p:eq(2)").after("<p>After</p>");
+            $("#wrap p:eq(2)").before("<p>Before</p>");
+            $("<p>insertAfter</p>").insertAfter("#wrap p:eq(0)");
+            $("<p>insertBefore</p>").insertBefore("#wrap p:eq(0)");
+            $("#wrap").prepend("<p>prepend</p>");    //자식 요소중 맨 앞
+            $("#wrap").append("<p>append</p>");      //자식 요소 중 맨 뒤
+        });     
+    </script>
+    <title>Document</title>
+</head>
+<body>
+    <div id="wrap">
+        <p>내용-index 0</p>
+        <p>내용-index 1</p>
+        <p>내용-index 2</p>
+    </div>
+</body>
+</html>

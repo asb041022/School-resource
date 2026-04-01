@@ -1,0 +1,98 @@
+html, body {
+    height: 1000px;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* 헤더 파트 */
+header {
+    width: 100%;height: 10%;
+    /* text-align: center; */
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background-color: lightgray;
+}
+
+
+/* 네비 파트 */
+nav {
+    width: 100%; height: 5%;
+    background-color: #333;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav > a {
+    text-decoration: none;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #555;
+}
+
+
+/* 메인 파트 */
+section {
+    width: 80%; height: 75%;
+    float: left;
+    /* background-color: red; */
+}
+.secWrap{
+    margin: 20px;
+}
+#timePrn{
+    float: right;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+}
+
+th,td {
+    border-bottom: 1px solid #000;
+    text-align: left;
+    padding: 8px;
+}
+td > input {
+    background-color: rgb(203, 235, 255);
+}
+
+
+/* 사이드 파트 */
+aside {
+    width: 20%; height: 75%;
+    float: right;
+    background-color: aliceblue;
+}
+.asideWrap {
+    margin: 20px;
+}
+form {
+    border: 1px solid gray;
+    font-size: 13px;
+    text-align: center;
+}
+form > p > input {
+    width: 65%;
+}
+
+
+/* 푸터 파트 */
+footer {
+    /* position: absolute; */
+    width: 100%; height: 10%;
+    margin-top: auto;
+    clear: left;
+    background-color: black;
+    color: white;
+}
+footer > p {
+    padding: 10px;
+}

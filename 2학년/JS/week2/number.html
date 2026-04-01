@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>구구단 출력</title>
+    <style>
+        tr {
+            display: inline-block; /*단 오른쪽 정렬*/
+        }
+        td {
+            display: inline-block; /*각 곱셈간의 간격 조정*/
+            padding: 0 20px 30px 20px;
+            margin: 15px;
+            border: 1px solid gray;
+        }
+        span {
+            display: block;
+            padding: 15px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <script>
+        document.write("<h1>구구단</h1>")
+        
+        document.write("<table>");
+
+            for (var i=1; i <=9; i++){ //몇단까지 들어갈거야?
+                document.write("<tr>");
+                document.write("<td><span>" + i + "단</span>"); //몇단이죠?
+                for (var j=1; j<=9; j++){ //몇까지 곱할예정?
+                    document.write(i + "x" + j + "=" + i*j + "<br>");
+                }
+                document.write("</td>"); //1개의 단의 곱이 끝나요
+                document.write("</tr>"); //1개의 단이 끝나요
+            }
+        document.write("</table>");
+
+    </script>
+</body>
+</html>

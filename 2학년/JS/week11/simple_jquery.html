@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .red  { color: red; }
+        .blue { color: blue; }
+        .green  { color: green; }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Cities</h1>
+        <ul>
+          <li id="one" class="red">Seoul</li>
+          <li id="two" class="red">London</li>
+          <li id="three" class="red">Newyork</li>
+          <li id="four">Tokyo</li>
+        </ul>
+      </div>
+      <button onclick="changeText()">ChangeText</button>
+
+      <script>
+
+        $(".red").css("background-color:yellow").html("Seoul");
+
+        jQuery = function( selector, context ) {
+            return new foo( selector, context );
+        };
+        
+        window.jQuery = window.$ = jQuery;
+
+        //jQuery.prototype.init = function( selector ){
+        foo = function( selector ){
+            this.node = document.querySelectorAll(selector);
+            this.html = function (val){
+                for (let x = 0 ; x < this.node.length; x++)
+                    this.node[x].innerHTML =val;
+                return this;
+                }
+            this.class = function (val){
+                for (let x = 0 ; x < this.node.length; x++)
+                    this.node[x].className =val;
+                return this;
+            }
+        }
+        
+        let n = new foo(".red");
+        function foo(selector){
+            this.nodes = document.querySelectorAll(selector); //node list return
+        }
+
+        function changeText()
+        {
+            /*let nodes = document.querySelectorAll('.red');
+            console.log(nodes);
+            for (let x = 0 ; x < nodes.length; x++)
+                nodes[x].className = "blue";
+                nodes[x].innerHTML = "Busan";*/
+
+            $('.red').html('Busan').class('blue');   
+            console.log(jQuery(".red").html()) ;
+        }
+      </script>
+      <script>
+
+      </script>
+</body>
+</html>

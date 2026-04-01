@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>14주차 PPT 3-2번 문제</title>
+
+</head>
+<body>
+    <h2>book 객체 만들기</h2>
+    <hr>
+    <script>
+        function newBook(title, author, price){
+            let book = new Object();
+                
+            book.title = title;
+            book.author = author;
+            book.price = price;
+
+            return book;
+        }
+
+        let bookArray = [];
+
+        for (let i=0; i < 5; i++) {
+
+            let userInput = prompt("콤마(,)로 분리하면서 책제목,저자,가격 순으로 입력하시오");
+            
+            let [title, author, price] = userInput.split(","); //bookInfo[0]=title, bookInfo[1]=author, bookInfo[2]=price
+            let bookInfo = new newBook(title.trim(), author.trim(), price.trim());
+
+            bookArray.push(bookInfo);
+            
+            document.write("<p>book : " + bookInfo.title + "," + bookInfo.author + "," + bookInfo.price + "</p>");
+        }
+
+        let hightestPrice = bookArray[0]
+
+        for (let j=0; j < bookArray.length; j++){
+            if(parseInt(bookArray[j].price) > parseInt(hightestPrice.price)){
+                hightestPrice = bookArray[j];
+            }
+        }
+        document.write("<hr><p>가격이 가장 비싼 책은 " + hightestPrice.title + " 입니다.")
+    </script>
+    <hr>
+</body>
+</html>
+
+
+<!--
+    1. trim() 매서드를 사용해 혹여나 사용자가 입력했을 공백을 제거하고 확인
+        let name = ' kitae ';
+        name = name.trim();
+    2. 
+-->

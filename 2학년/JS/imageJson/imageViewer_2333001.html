@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Viewer</title>
+    <style>
+        p { display: flex; }
+        .large { margin: 0; padding: 0; width: 600px; height: 400px; }
+        .small { margin: 0; padding: 0; width: 150px; height: 100px; }
+    </style>
+</head>
+<body>
+    <h1>Image Viewer</h1>
+    <p><img src="images/pic_1.jpg" id="cup_img_large" class="large"></p>
+    <p class="list"></p>
+    <button onclick="loadImageFromServer()">Load Images</button>
+
+    <script>
+        function loadImageFromServer() {
+            const xhr = new XMLHttpRequest();
+            
+            xhr.open('GET', 'imageJson\imagelist.json', true);
+            
+            xhr.send();
+
+            xhr.onreadystatechange = function () {
+                if (xhr.readyState !== XMLHttpRequest.DONE) return;
+
+                if (xhr.status === 200) {
+                    const imageList = JSON.parse(xhr.responseText);
+                    const listContainer = document.querySelector('.list');
+                    listContainer.innerHTML = '';
+
+                    imageList.forEach(image => {
+                        const img = document.createElement('img');
+                        img.setAttribute('src', image.url);
+                        img.className = 'small';
+                        listContainer.appendChild(img);
+                    });
+                } else {
+                    console.log(`[${xhr.status}] : ${xhr.statusText}`);
+                }
+            };
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>로또 365 프로그램</title>
+    <style>
+        .match {background-color: green;}
+        .nomatch { background-color: red;}
+        td { border: 1px solid gray; padding: 5px; }
+    </style>
+<style data-emotion="css" data-s=""></style></head>
+<body>
+    <h1>당첨결과입니다.</h1>
+    당첨번호입니다.<br>
+    <br>
+    2개의 숫자가 일치하였습니다.<br>
+    <br>
+
+    <script>
+        let input = (prompt("숫자 6개 입력"));
+        input = input.split(',');
+
+        if (input.length !=6){
+            document.write("6개의 입력이 필요합니다");
+        }
+
+        const win = [];
+        //추첨
+        draw();
+        
+        //추첨함수 출력
+        result = "<table><tbody><tr>";
+        for (let x of win){
+            result += "<td>" + x + "</td>"
+        }
+        result += "</table></tbody></tr>";
+        
+        document.body.innerHTML += result;
+            
+        //당첨확인
+        result = "<table><tbody><tr>";
+        for (let x of input){
+            str = "nomatch";
+            if(win.includes(Number(x))){ //자동 형변환이 이루어지지 X
+                str = "match";    
+                result += `<td class="${str}">${x}</td>`
+            }
+        }
+        result += "</table></tbody></tr>";
+            
+        //추첨함수
+        function draw(){
+            while (win.length < 6){
+                let ran = Math.floor(Math.random()*45+1);
+                if(win.includes(ran))
+                coutinue;
+                win.push(ran);
+            } 
+        }
+    
+        
+    </script>
+        
+</body>

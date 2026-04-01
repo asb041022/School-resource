@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Week15_Login.css">
+    <title>15주차 과제_회원가입</title>
+</head>
+<body>
+    <div class="Wrap">
+
+        <h2>회원 가입 신청서</h2>
+    
+        <form>
+            <fieldset class="field1">
+                <legend>사용자 정보</legend>
+                <label for="id">아이디:</label>
+                <input type="text" id="id" name="id" placeholder="4자 ~ 10자, 공백없이" required><br><br>
+                
+                <label for="password">비밀번호:</label>
+                <input type="password" id="password" name="password" placeholder="문자와 숫자, 특수 기호 포함" required><br><br>
+                
+                <label for="name">이름:</label>
+                <input type="text" id="name" name="name" required><br><br>
+                
+                <label for="contact">연락처:</label>
+                <input type="text" id="phone" name="phone" placeholder="010-0000-0000" required><br><br>
+                
+                <label for="email">이메일:</label>
+                <input type="email" id="email" name="email" placeholder="id@domain" required><br><br>
+                <label for="signup">가입 경로:</label>
+                <select id="signup" name="signup">
+                    <option value="blog">블로그</option>
+                    <option value="cafe">카페</option>
+                    <option value="advertisement">광고</option>
+                </select><br><br>
+            </fieldset>
+            
+            <fieldset class="field2">
+                <legend>이벤트와 새로운 소식</legend>
+                <input type="radio" name="chk_info" value="ON" checked="checked">메일 수신
+                <input type="radio" name="chk_info" value="OFF">메일 수신 안 함
+            </fieldset>
+            
+            <div class="subBtn">
+                <input type="button" onclick="userInfo()" value="가입하기">
+                <input type="submit" value="취소">
+            </div>
+        </form>
+    </div>
+
+
+    <script>
+        function userInfo(){
+            let user_email = document.getElementById('email').value;
+            
+            function mailChack(){
+                if (user_email.search('@') == -1){
+                    alert("잘못된 입력입니다");
+                    document.getElementById("email").value = '';
+                    //return;
+                }
+                else {
+                    let user_name = document.getElementById('name').value.toUpperCase();
+                    let user_tel = document.getElementById('phone').value;
+                    let user_id = document.getElementById('id').value;
+
+                    let tel_result = user_tel.substring(0,4) + "****" + user_tel.substring(8);
+
+                    document.write("<h2>회원가입정보</h2>" + 
+                                   "<p>아이디 : " +  user_id + "</p>" +
+                                   "<p>이름 : " +  user_name + "</p>" +
+                                   "<p>연락처 : " + tel_result + "</p>" +
+                                   "<p>이메일 : " + user_email + "</p>");
+                }  
+            }
+            mailChack();
+        }
+    </script>
+</body>
+</html>

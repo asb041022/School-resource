@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <script src="jQuery-3.7.1.js"></script>
+    <script>
+        $(function(){
+            var style1 = {"background-color":"red", "border": "2px"};
+            var style2 = {"background-color":"blue", "border": "2px"};
+            //$(".txt").prev().css(style1);                                          // 바로 전 형제         :내용 1, css 객체 리터럴로 지정
+            //$(".txt + p").css(style2); //.txt 이후로 바로 p인애                     // 바로 다음 p 형제     :내용 3 
+            //$(".txt").next().next().css("background-color", "yellowgreen");        // 다음다음형제  :내용 4, chaining
+            
+            /* 복수 선택 */
+            //$(".txt").nextAll().css(style2);
+            //$(".txt").prevAll().css(style1);
+            //$(".txt").siblings().css("color","yellow"); //나를 제외한 모든 형제노드들
+
+            /* 제한*/
+            //$(".txt").nextUntil("#txt5").css("font-size","2rem"); //처음 지정한곳 ~ nextUntill로 지정한곳 사이에 있는 애들 (당사자들 포함 X)
+        });
+    </script>
+</head>
+<body>
+    <div id="wrap">
+        <h3>인접관계선택자</h3>
+        <p>내용1</p>
+        <p class="txt">내용2</p>
+        <p>내용3</p>
+        <p>내용4</p>
+        <p id="txt5">내용5</p>
+        <p>내용6</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>회원가입</h3>
+    <hr>
+    <form action="http://192.168.142.46:3000/register" method="post">
+        이름 : <input type="text" name="name" value=""><br>
+        암호 : <input type="password" name="password" value="" maxlength="8"><br>
+        이메일주소 : <input type="email" name="email" value=""><br>
+        성별 : <input type="radio" name="gender" value="male">남성
+        <input type="radio" name="gender" value="female">여성<br>
+        전화번호 : <input type="tel" name="tel" value=""><br>
+        생년월일 : <input type="date" name="birth"><br>
+        <input type="submit"><input type="reset">
+    </form>
+</body>
+</html>

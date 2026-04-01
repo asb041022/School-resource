@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>시계 실행</title>
+    <script>
+        function launchClockPopup() {
+            var clockWindow = window.open("clock.html", "시계", "width=500,height=300");
+            setTimeout(function () {
+                clockWindow.close();
+            }, 10000); // 10초 후에 닫기
+        }
+    </script>
+</head>
+<body>
+    <button onclick="launchClockPopup()">시계 실행</button>
+</body>
+</html>
